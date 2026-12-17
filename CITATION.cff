@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this preprint or verification scripts, please cite it as below."
+title: "Algebraic integrability and compact caustics of higher-dimensional billiards"
+version: "1.0.0"
+date-released: "2026-12-18"
+authors:
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: "Peng"
+    given-names: "Qian"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+license: "MIT"

@@ -1,8 +1,18 @@
+"""Finite checks only, not proof premises. Run with unoptimized CPython 3.8+
+on macOS or Linux (stdlib resource: peak RSS in bytes or KiB, respectively).
+All fixtures are deterministic. Modular ranks witness only the sampled matrices;
+the interval computation assumes the cubic recurrence. The last two tests use
+binary64 floats, not certified enclosures.
+"""
+
 import math
 import resource
 import sys
 from collections import Counter
 from fractions import Fraction
+
+
+PRIME = 65537
 
 
 class Poly(dict):
@@ -159,8 +169,8 @@ def rank_mod(rows, prime):
 
 
 def cubic_tests():
-    prime = 65537
-    for weight in range(1, 61):
+    prime = PRIME
+    for weight in range(2, 61):
         powers = [(left, (weight-2*left)//3) for left in range(weight//2+1)
                   if (weight-2*left) % 3 == 0]
         rows = [[slope**left*(1-slope)**right - (6-slope)**left*(slope-5)**right
@@ -168,29 +178,32 @@ def cubic_tests():
         assert rank_mod(rows, prime) == len(powers)
     roots = {value*value % prime: value for value in range(prime//2+1)}
     inverse_two = (prime+1)//2
-    for seed in range(2, 800):
-        points = set()
-        queue = [(seed, 1)]
-        for depth in range(25):
-            layer = []
-            for previous, mark in queue:
-                discr = (17*mark**2-4*previous*mark-4*previous**2) % prime
-                if not discr or discr not in roots:
+    seed = (11, 1)
+    layers = 25
+    points = set()
+    queue = [seed]
+    for depth in range(layers):
+        layer = []
+        for previous, mark in queue:
+            discr = (17*mark**2-4*previous*mark-4*previous**2) % prime
+            if not discr or discr not in roots:
+                continue
+            for sign in (-1, 1):
+                after = ((-mark+sign*roots[discr])*inverse_two) % prime
+                if not after or after == mark or (after+2*mark) % prime == 0:
                     continue
-                for sign in (-1, 1):
-                    after = ((-mark+sign*roots[discr])*inverse_two) % prime
-                    if not after or after == mark or (after+2*mark) % prime == 0:
-                        continue
-                    layer.append((mark, after))
-                    points.add(((mark**2+mark*after+after**2) % prime,
-                                (-mark*after*(mark+after)) % prime))
-            queue = layer
-        if len(points) >= 100:
-            break
+                layer.append((mark, after))
+                points.add(((mark**2+mark*after+after**2) % prime,
+                            (-mark*after*(mark+after)) % prime))
+        queue = layer
+    assert len(points) == 149
     powers = [(left, right) for left in range(13) for right in range(13-left)]
     rows = [[slope**left*offset**right for left, right in powers]
             for slope, offset in sorted(points)[:110]]
-    assert rank_mod(rows, prime) == len(powers) == 91
+    assert len(rows) == 110 and rank_mod(rows, prime) == len(powers) == 91
+    print(f'modular: p={prime}, scalar weights 2..60 (weight 1 empty); seed={seed}, c=1, '
+          f'{layers} layers, {len(points)} retained (M,J), first {len(rows)} sorted rows, '
+          f'degree <=12, rank {len(powers)}')
 
 
 UNIT = 10**55
@@ -240,10 +253,46 @@ def model_tree(depth):
         slope = multiply(square, (pair[0]+UNIT, pair[1]+UNIT))
         negative_offset = multiply(multiply(square, mark), pair)
         lines.append((slope[0]-negative_offset[1], slope[1]-negative_offset[0]))
-    assert disjoint(ratios) == 2**depth
-    assert disjoint(lines) >= 2**(depth-1)
-    print('intervals: %d disjoint ratios, %d disjoint final line projections'
-          % (disjoint(ratios), disjoint(lines)))
+    ratio_count, projection_count = disjoint(ratios), disjoint(lines)
+    assert ratio_count == 2**depth
+    assert projection_count == 2**(depth-1)
+    print(f'intervals: scale 10^55, r=1/2, b=c=1, depth {depth}: {ratio_count} disjoint '
+          f'ratios, {projection_count} disjoint M+J projections (line lower bound)')
+
+
+def normal_eigenvalue_tests():
+    shapes = ((1, 1, 1), (1, 1, 3), (1, 2, 3), (2, 2, 3, 3))
+    count = limits = 0
+    for radii in shapes:
+        unit = ((Fraction(2, 3), Fraction(-2, 3), Fraction(1, 3)) if len(radii) == 3
+                else (Fraction(1, 2),) * 4)
+        for direction in ((1,) + (0,) * (len(radii)-1), unit):
+            hit = [radius*coord for radius, coord in zip(radii, direction)]
+            for shift in (Fraction(-1), Fraction(0), Fraction(1, 2)):
+                shape = [radius**2-shift for radius in radii]
+                normal = [coord/(axis+shift) for coord, axis in zip(hit, shape)]
+                assert dot(hit, normal) == 1
+                for level in (shift-Fraction(1, 2), shift, shift+1, shift+5):
+                    inverse = [1/(axis+level) for axis in shape]
+                    raised = [entry*coord for entry, coord in zip(inverse, hit)]
+                    quadratic = dot(hit, raised)
+                    matrix = [[left*right + ((1-quadratic)*inverse[row] if row == col else 0)
+                               for col, right in enumerate(raised)]
+                              for row, left in enumerate(raised)]
+                    image = [dot(row, normal) for row in matrix]
+                    if level == shift:
+                        eigenvalue = dot(normal, normal)
+                        old_value = -dot(normal, normal)
+                        limits += 1
+                    else:
+                        eigenvalue = (quadratic-1)/(shift-level)
+                        old_value = (1-quadratic)/(shift-level)
+                    assert image == [eigenvalue*entry for entry in normal]
+                    assert image != [old_value*entry for entry in normal]
+                    count += 1
+    assert (count, limits) == (96, 24)
+    print(f'exact: M_t U_q x, {count} rational cases including {limits} at t=q; '
+          'old sign rejected throughout')
 
 
 def pencil_tests():
@@ -315,10 +364,12 @@ def momentum_tests():
                      - dot(first[dimension:], second[:dimension]) for first in vectors]
                     for second in vectors]
 
-        assert rank_mod(generators, 65537) == 2*dimension-3
-        assert rank_mod(brackets(generators), 65537) == 2*dimension-4
-        assert rank_mod(chain, 65537) == dimension-1
+        assert rank_mod(generators, PRIME) == 2*dimension-3
+        assert rank_mod(brackets(generators), PRIME) == 2*dimension-4
+        assert rank_mod(chain, PRIME) == dimension-1
         assert not any(any(row) for row in brackets(chain))
+    print('exact: integer momentum and chain bracket samples')
+    print(f'modular: p={PRIME}, momentum, bracket and chain rank witnesses, k=3,4,6,9')
 
 
 def metric_tests():
@@ -339,6 +390,12 @@ def metric_tests():
         reflected = [entry-scale*axis for entry, axis in zip(velocity, raised)]
         assert dot(reflected, lower(reflected)) == dot(velocity, lower(velocity))
         assert dot(conormal, reflected) == -dot(conormal, velocity)
+        length_squared = sigma**2*dot(velocity, lower(velocity))
+        for vector in (velocity, reflected):
+            along = [base+entry/7 for base, entry in zip(point, vector)]
+            factor = 1+sign*dot(along, along)
+            assert factor > 0
+            assert factor*dot(vector, vector)-sign*dot(along, vector)**2 == length_squared
 
 
 def shell_orbit():
@@ -371,7 +428,8 @@ def shell_orbit():
         maximum = max(maximum, max(abs(data(param)[2]-expected)
                                    for param, expected in zip(levels, initial)))
     assert maximum < 1e-10
-    print('5D shell: max drift in five invariants over 1000 reflections %.3g' % maximum)
+    print('float: 5D shell, 1000 prescribed alternating hits (1,4), hit error <2e-14; '
+          'max drift in five sampled pencil values %.3g <1e-10' % maximum)
 
 
 def waist_test():
@@ -408,22 +466,25 @@ def waist_test():
     det = height_col[0]*speed_col[1]-height_col[1]*speed_col[0]
     assert abs(trace-(2-4*length**2*curvature/radius)) < 1e-9
     assert abs(det-1) < 1e-9
-    print('quartic waist: trace %.12f, determinant %.12f' % (trace, det))
+    print('float: quartic waist, ell/R=0.83, 65 bisections, one-sided step 1e-6, '
+          'momentum error <1e-13; trace %.12f, determinant %.12f (tol 1e-9)' % (trace, det))
 
 
 def run():
     if not __debug__:
         raise RuntimeError('Do not disable assertions')
+    print(f'Python {sys.version.split()[0]} on {sys.platform}; finite checks only, not proof premises')
     for dimension in (3, 4, 6):
         quartic(dimension)
     commutator(3)
     reflection_scaling()
     pencil_tests()
     metric_tests()
+    print('exact: quartics d=3,4,6; Hessian size 3; scaled graph (0,+1,-1); '
+          'pencils d=3,4,7,11; chart lengths (+1,-1)')
+    normal_eigenvalue_tests()
     momentum_tests()
-    print('exact: singular quartics, commutator, three curvatures, pencils, momenta and brackets')
     cubic_tests()
-    print('modular: weights 1..60, evaluation rank 91 through degree 12')
     model_tree(12)
     shell_orbit()
     waist_test()

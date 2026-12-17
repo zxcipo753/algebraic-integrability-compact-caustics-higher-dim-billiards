@@ -2,12 +2,25 @@
   "title": "Algebraic integrability and compact caustics of higher-dimensional billiards",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-18",
   "creators": [
-    {"name": "Wu, Peiwei", "orcid": "0009-0008-3096-1669"},
-    {"name": "Peng, Qian", "orcid": "0009-0009-2486-2485"}
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
   ],
   "license": "mit",
-  "keywords": ["Birkhoff conjecture", "algebraic integrability", "higher-dimensional billiards", "compact caustics", "ellipsoids", "confocal shells"]
+  "keywords": [
+    "Birkhoff conjecture",
+    "algebraic integrability",
+    "higher-dimensional billiards",
+    "compact caustics",
+    "ellipsoids",
+    "confocal shells"
+  ]
 }

@@ -1,3 +1,10 @@
+"""Deterministic finite checks, not proof premises. Use unoptimized CPython
+3.8+ on macOS or Linux (stdlib resource: peak RSS in bytes or KiB respectively).
+This second implementation uses the same cubic recurrence as verify.py, not an
+independent derivation of it. The cone, other singular mirrors, cusp cycles,
+D-finite example and planar flex are auxiliary polynomial fixtures only.
+"""
+
 import os
 
 for setting in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS",
@@ -95,6 +102,7 @@ def dot(left, right):
 
 
 def winding_cycles(degree, power):
+    """Cycle lengths of a prescribed modular shift, not computed monodromy."""
     unseen = set(range(degree))
     lengths = []
     while unseen:
@@ -189,7 +197,8 @@ def check_closures(dimension):
     assert winding_cycles(3, 3) == [1, 1, 1]
     assert winding_cycles(4, 2) == [2, 2]
     assert winding_cycles(4, 4) == [1, 1, 1, 1]
-    print(f"R^{dimension}: quartics, cone, singular cubic/quartic, infinity sections and cusp cycles OK")
+    print(f"exact: d={dimension} quartic at infinity and null-coordinate discriminant; "
+          "auxiliary: cone, other singular mirrors and prescribed cusp cycles OK")
 
 
 def check_valuations():
@@ -216,7 +225,8 @@ def check_valuations():
     tangent += (param + Fraction(1, 2)) ** 4 - 1
     assert tangent == 2 * param ** 3 + param ** 4
     assert tangent.order("t") == 3 and 1 - Fraction(3, 2) != 0
-    print("Orders at Q_infinity, D-finite ODE, 4-cycle and two nonisotropic triple contacts OK")
+    print("exact: quartic orders and triple contact; auxiliary: D-finite ODE, "
+          "prescribed 4-cycle and second contact OK")
 
 
 def check_planar_flex():
@@ -230,7 +240,54 @@ def check_planar_flex():
     remainder = metric - (4 * axial ** 2 - 1) * flex_factor
     assert remainder == 12 * axial ** 2 - 2
     assert remainder * (12 * axial ** 2 + 2) - 144 * flex_factor == 428
-    print("Plane x^2 + z^4 = 1: simple nonisotropic complex flex OK")
+    print("auxiliary: plane x^2 + z^4 = 1, simple nonisotropic complex flex OK")
+
+
+def check_curved_residues():
+    """Extract the simple-pole coefficient from the cleared ambient determinant."""
+    quarter, half, three_quarters = Fraction(1, 4), Fraction(1, 2), Fraction(3, 4)
+    unit = (Fraction(2, 3), Fraction(-2, 3), Fraction(1, 3))
+    samples = [((half, half, half), unit),
+               ((quarter, half, three_quarters), unit),
+               ((half, half, three_quarters), unit),
+               ((quarter, quarter, half, half), (half, -half, half, -half))]
+    parameter = variable("t")
+    for curvature in (-1, 1):
+        count = repeated = 0
+        for axes, speeds in samples:
+            assert dot(speeds, speeds) == 1
+            position = (0,) * len(axes) + (1,)
+            velocity = speeds + (0,)
+            metric = (1,) * len(axes) + (curvature,)
+            spectrum = axes + (-curvature,)
+            assert -curvature not in axes
+            distinct = sorted(set(spectrum))
+            denominator = math.prod(parameter + axis for axis in distinct)
+            cofactors = [sign * math.prod(parameter + other for other in distinct if other != axis)
+                         for sign, axis in zip(metric, spectrum)]
+
+            def pairing(left, right):
+                return sum(factor * first * second
+                           for factor, first, second in zip(cofactors, left, right))
+
+            numerator = (pairing(position, velocity) ** 2
+                         - pairing(position, position) * pairing(velocity, velocity))
+            for axis in sorted(set(axes)):
+                assert denominator.sub(t=-axis) == numerator.sub(t=-axis) == 0
+                slope = denominator.derivative("t").sub(t=-axis).terms[()]
+                linear = numerator.derivative("t").sub(t=-axis).terms[()]
+                residue = Fraction(linear, slope ** 2)
+                speed_squared = sum(speed ** 2 for value, speed in zip(axes, speeds) if value == axis)
+                assert speed_squared > 0
+                assert residue == curvature * speed_squared / (axis + curvature)
+                assert residue != curvature * speed_squared / (-axis - curvature)
+                if axis == half and speed_squared == 1:
+                    assert residue == (Fraction(2, 3) if curvature == 1 else 2)
+                count += 1
+                repeated += axes.count(axis) > 1
+        assert (count, repeated) == (8, 4)
+        print(f"exact: curvature {curvature:+d}, {count} determinant residues including "
+              f"{repeated} repeated blocks; old sign rejected throughout")
 
 
 def check_reflection():
@@ -286,6 +343,10 @@ def check_cubic():
     reflected = 6 * mark ** 2 - incoming
     equation = following ** 2 + mark * following + previous ** 2 + previous * mark - 4 * mark ** 2
     assert following ** 3 - mark ** 3 - (following - mark) * reflected == (following - mark) * equation
+    slope = mark ** 2 + mark * following + following ** 2
+    offset = -mark * following * (mark + following)
+    assert slope - reflected == equation
+    assert offset - (mark ** 3 - mark * reflected) == -mark * equation
     assert equation.sub(a=ratio * mark, e=multiplier * mark) == mark ** 2 * (ratio ** 2 + ratio + multiplier ** 2 + multiplier - 4)
     discriminant = 17 - 4 * ratio - 4 * ratio ** 2
     assert discriminant.derivative("r") ** 2 + 16 * discriminant == 288
@@ -293,7 +354,8 @@ def check_cubic():
     assert equation.sub(a=1, b=1) == (following - 1) * (following + 2)
     assert discriminant.sub(r=1) == 9 and discriminant.sub(r=0) == 17
     assert winding_cycles(2, 1) == [2]
-    print("Cubic secants, divided recurrence, diagonal roots, simple discriminant swap OK")
+    print("exact: cubic secants, shared sibling line, divided recurrence, diagonal roots, "
+          "simple discriminant zero and prescribed transposition OK")
 
 
 def check_model_invariants(limit):
@@ -450,18 +512,22 @@ def check_tree(depth):
             assert left[0][1] < right[0][0]
         check_disjoint(lines)
         assert len(lines) == 2 ** (level - 1)
-    print(f"Depth {depth}: certified inverse prefixes, {len(nodes)} disjoint ratio intervals, {len(lines)} distinct last lines")
+    print(f"intervals: scale 2^180, r=1/2, b=c=1, depths 1..{depth}, inverse prefixes; "
+          f"final {len(nodes)} disjoint ratios, {len(lines)} disjoint (M,J) boxes "
+          "after merging siblings by the cubic identity")
 
 
 def main():
     if not __debug__:
         raise RuntimeError("Run without -O: checks use assertions")
+    print(f"Python {sys.version.split()[0]} on {sys.platform}; finite checks only, not proof premises")
     for dimension in (3, 4):
         check_closures(dimension)
         check_hessian_identity(dimension - 1)
     check_valuations()
     check_planar_flex()
     check_reflection()
+    check_curved_residues()
     check_cubic()
     check_model_invariants(30)
     check_tree(12)

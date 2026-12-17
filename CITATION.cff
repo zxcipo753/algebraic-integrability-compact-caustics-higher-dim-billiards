@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this preprint or verification scripts, please cite it as below."
 title: "Algebraic integrability and compact caustics of higher-dimensional billiards"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-18"
 authors:
   - family-names: "Wu"

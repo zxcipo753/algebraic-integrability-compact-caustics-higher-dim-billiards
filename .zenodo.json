@@ -2,25 +2,29 @@
   "title": "Algebraic integrability and compact caustics of higher-dimensional billiards",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.1.0",
-  "publication_date": "2026-12-18",
+  "version": "2.0.0",
+  "publication_date": "2026-12-25",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
   "creators": [
     {
       "name": "Wu, Peiwei",
-      "orcid": "0009-0008-3096-1669"
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
     },
     {
       "name": "Peng, Qian",
-      "orcid": "0009-0009-2486-2485"
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
     }
   ],
-  "license": "mit",
+  "description": "<p>A bounded connected Euclidean billiard of dimension d ≥ 3 with C<sup>2</sup> boundary admits d−1 independent commuting algebraic first integrals at unit speed if and only if it is a solid ellipsoid or a confocal shell. More generally, on every other table, k independent global algebraic integrals with Poisson matrix of rank 2s satisfy k − s ≤ d − 2. Every maximal commuting rank from 0 to d−2 occurs on a real-analytic, positively curved nonellipsoid.</p><p>Among convex C<sup>2</sup> tables compactly contained in hyperbolic space or an open hemisphere, completeness characterizes quadrics. We extend Gruber's convex caustic theorem to both settings without boundary regularity: in Euclidean, hyperbolic, and spherical geometries, if reflection in a convex table preserves the tangent lines of a compact immersed C<sup>2</sup> hypersurface in its interior, each component maps diffeomorphically onto a quadric confocal with the table, with no match of contacts prescribed.</p>",
   "keywords": [
+    "mathematical billiards",
     "Birkhoff conjecture",
     "algebraic integrability",
-    "higher-dimensional billiards",
-    "compact caustics",
-    "ellipsoids",
-    "confocal shells"
+    "caustics",
+    "confocal quadrics",
+    "hyperbolic geometry"
   ]
 }

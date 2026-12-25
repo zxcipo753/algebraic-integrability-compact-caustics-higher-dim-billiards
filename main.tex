@@ -36,29 +36,31 @@
 
 \title{Algebraic integrability and compact caustics of higher-dimensional billiards}
 \author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
-\date{December 18, 2026}
+\date{December 18, 2026; expanded December 25, 2026}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-In every dimension $d\ge3$, a smooth bounded Euclidean billiard admits
-$d-1$ independent commuting algebraic first integrals at unit speed
-if and only if it is a solid ellipsoid or a confocal shell. We impose
-no degree bound, projective regularity, curvature or simple-axis
-hypothesis. Every smaller maximal commuting rank occurs on a positively
-curved nonellipsoid. We determine the polynomial and rational integrals
-of an explicit quartic singular at infinity. The obstruction comes from
-a complex tangent of order three at a real mark: we transport identities
-of jets to a correspondence with Zariski dense orbits and test all joint
-sheets.
-For convex tables we give an alternative proof of P.~M.~Gruber's
-1995 support caustic theorem~\cite{Gruber}. We also prove rigidity for
-invariant tangent lines of immersions with compact source, without
-assuming convexity of the immersed hypersurface or a prescribed match
-of contacts. We extend the integrability criterion and both caustic
-results to convex tables compactly contained in projective charts of
-the sphere and hyperbolic space.
+A bounded connected Euclidean billiard of dimension $d\ge3$ with
+$C^2$ boundary admits $d-1$ independent commuting algebraic first
+integrals at unit speed if and only if it is a solid ellipsoid or a
+confocal shell. More generally, on every other table, $k$ independent
+global algebraic integrals with Poisson matrix of rank $2s$ satisfy
+$k-s\le d-2$. For finite tuples on lines, reflection must preserve
+the set of joint values or a coherent choice on whole oriented lines.
+At a cubic contact in a complex tangent direction, the limiting
+reflection law has Zariski dense orbits in one symplectic plane.
+Every maximal commuting rank from zero to $d-2$ occurs
+on a real analytic, positively curved nonellipsoid.
+
+Among convex $C^2$ tables compactly contained in hyperbolic
+space or an open hemisphere, completeness characterizes quadrics. We extend Gruber's convex caustic theorem to both settings
+without boundary regularity. In all three geometries, if reflection
+in a convex table preserves the tangent lines of a compact immersed
+$C^2$ hypersurface in its interior, each component maps
+diffeomorphically onto a quadric confocal with the table. No match
+of contacts is prescribed.
 \end{abstract}
 
 \section{Results and background}\label{sec:intro}
@@ -68,7 +70,7 @@ first integrals. It also has a family of interior hypersurfaces whose
 tangent lines are preserved by reflection. In dimensions at least three
 one polynomial integral need imply neither property. We prove rigidity
 separately for completeness and for invariant tangencies. The two
-arguments meet in the classification of tables with holes: there,
+arguments meet in the classification of tables with holes, where
 completeness forces the inner boundary to be a caustic of the outer
 billiard. Once this invariance has been established, confocality follows
 from Gruber's convex caustic theorem~\cite{Gruber}. The difficulty is to
@@ -77,7 +79,7 @@ without assuming that the two billiard maps commute.
 
 Throughout, $d\ge3$, $n=d-1$, and smooth means $C^\infty$. A Euclidean
 table is a connected bounded open subset $\Omega\subset\R^d$ with
-smooth embedded boundary unless stated otherwise. A line is oriented:
+$C^2$ embedded boundary unless stated otherwise. We use the symplectic space of oriented lines
 \[
  \LL=\{(x,v):v^2=1\}/((x,v)\sim(x+sv,v)),\qquad
  \omega=\dd(v\cdot\dd x).
@@ -89,7 +91,7 @@ direction as kernel, so $\LL$ is symplectic of dimension $2n$. A
 transverse reflection at $x$ sends $v$ to
 $v-2(v\cdot N)N$ for a unit normal $N$. At a varying hit it preserves
 $v\cdot\dd x$, hence induces a local symplectic map. Brackets of free
-integrals can equally be taken before reduction: their Hamiltonian
+integrals can equally be taken before reduction because their Hamiltonian
 fields preserve speed and project modulo flight.
 
 \subsection{Integrals and rank}
@@ -99,13 +101,13 @@ flight germs, not arbitrary assigned values on the boundary. We use
 the following classes.
 \begin{enumerate}[label=(\roman*)]
 \item Polynomials in velocity with smooth position coefficients, restricted
-to unit speed; or rational functions on $\LL$, allowing poles and
+to unit speed, or rational functions on $\LL$, allowing poles and
 requiring identities on the regular locus.
 \item Smooth functions on the interior unit phase space algebraic in
 velocity at each fixed position. Algebraicity is over the function
-field of the velocity sphere; the coefficients need not vary analytically
+field of the velocity sphere. The coefficients need not vary analytically
 with position. No uniform degree is required in this definition.
-\item A finite algebraic tuple on $\LL$: over its complex rational
+\item Finite algebraic tuples on $\LL$. Over its complex rational
 function field take finitely many finite extensions generated by tuples
 and include all conjugate joint values. A sheet evaluates all entries
 by the \emph{same} field embedding. The set of joint values is preserved
@@ -114,7 +116,7 @@ on generic transverse reflection pencils.
 Here generic identities hold on a dense subset of the full regular
 incidence, with both mark and direction varying. Ordinary lines are
 those on the open locus of finite, unramified joint values without
-poles. For a single irreducible tuple we also allow one coherent choice:
+poles. For a single irreducible tuple we also allow one coherent choice. We
 assign a joint value to every ordinary whole oriented line, the same on
 all its segments, and require conservation at every transverse collision
 where both determinations are ordinary.
@@ -122,18 +124,30 @@ where both determinations are ordinary.
 Rank is generic differential rank on the unit reduction. For algebraic
 tuples we take rank over $\C$ in the complexified cotangent space and
 test independence and Poisson rank on each irreducible joint component.
-For a preserved union the list must be independent on each component;
-we use $2s$ for the maximum of their generic bracket ranks, so that
+For a preserved union the list must be independent on each component.
+We use $2s$ for the maximum of their generic bracket ranks, so that
 the bound on bracket rank holds on every sheet. Real and imaginary parts
-of one branch do not automatically count as two commuting integrals:
-as separate entries they must pass the joint conservation, independence
+of one branch do not automatically count as two commuting integrals.
+As separate entries they must pass the joint conservation, independence
 and bracket tests. Completeness means rank $n$ with pairwise zero
 brackets on every component. Energy is not counted.
+
+There is a useful larger class at the same numerical threshold.
+For a branch $F$ let $W$ be the span of its Hamiltonian vectors.
+If the bracket rank on this branch is $2s'$, then
+\[
+ \dim(W\cap W^\omega)=k-2s'\le \dim W^\omega=2n-k .
+\]
+Thus $k-s'\le n$, with equality precisely when
+$\ker\dd F=W^\omega$ is isotropic. If $k-s=n$ for the maximum
+bracket rank, equality holds on \emph{every} branch. We call this
+the isotropic-kernel condition. It allows noncommuting integrals.
 
 These are global definitions. For the rank obstruction on a convex
 table alone, it suffices that for each finite length the two endpoint
 fibers share a joint value on a dense subset of the regular chains.
-The sheet may depend on the chain. This weaker endpoint test does not
+The sheet may depend on the chain. Matching the entries separately
+could use incompatible embeddings. This weaker endpoint test does not
 replace global conservation in the classification of tables with holes.
 For $A=A^T>0$ put
 \[
@@ -162,7 +176,11 @@ tables for the global integrals above are
  \EE(A)\setminus\overline{\EE(A-\lambda I)},\qquad
  0<\lambda<\lambda_{\min}(A).
 \]
-Both these tables and the solid ellipsoids have complete polynomial
+The classification is unchanged if completeness is replaced by the
+existence of an independent global tuple with $k-s=d-1$. In particular
+\eqref{eq:rank} holds even for a table all of whose components are
+ellipsoids unless the table is a solid ellipsoid or a confocal shell.
+Both confocal shells and solid ellipsoids have complete polynomial
 systems of velocity degree at most two, including with repeated axes.
 \end{mainthm}
 
@@ -173,7 +191,7 @@ of one in \eqref{eq:rank} cannot be improved even for algebraic mirrors.
 
 \begin{mainthm}[Partial integrability]\label{thm:partial}
 Every integer from $0$ through $d-2$ is the exact maximal commuting
-rank of a smooth positively curved nonellipsoid, simultaneously in the
+rank of a real analytic, positively curved nonellipsoid, simultaneously in the
 polynomial, rational and algebraic classes. At the upper endpoint one
 may take
 \begin{equation}\label{eq:quartic}
@@ -185,6 +203,14 @@ reduction are exactly the polynomials in
 $L_{ij}=x_i v_j-x_jv_i$, $1\le i<j\le d-1$. Rational integrals are
 rational in these momenta, and algebraic integrals are algebraic over
 their field.
+
+More generally, the polynomial and rational conclusions hold for
+every convex $C^2$ nonellipsoid invariant under horizontal
+$\SO(d-1)$. So does the algebraic conclusion for setwise preserved
+finite tuples. For a single coherent determination or a smooth
+velocity-algebraic integral the latter conclusion holds if, at some
+equator of maximal radius $R$, the meridian curvature $\gamma$
+satisfies $R\gamma\ne1$.
 \end{mainthm}
 
 \subsection{Two meanings of caustic}
@@ -197,12 +223,14 @@ line meeting $K$. For an immersed hypersurface, instead, a tangent line
 passes through an image point in a tangent direction of some sheet.
 Invariance means that reflection at either boundary hit gives another
 such line, with no prescribed outgoing sheet or contact.
+For a general convex table we test at each hit with a unique supporting
+normal, whether or not the other hit is regular.
 
 \begin{mainthm}[Compact interior caustics]\label{thm:caustic}
-Let $\Omega$ be the interior of a compact convex body in $\R^d$.
+Let $\Omega$ be a bounded convex domain in $\R^d$.
 
 \textup{(Gruber's theorem~\cite{Gruber}, equivalent dense-mark
-formulation; alternative proof.)}
+formulation.)}
 The support condition on a dense set of boundary marks holds
 if and only if, up to translation,
 \begin{equation}\label{eq:focal}
@@ -210,30 +238,35 @@ if and only if, up to translation,
 \end{equation}
 where $\B$ is the closed unit ball.
 
-\textup{(Invariant tangencies.)} Suppose the table is smooth. Let a
+\textup{(Invariant tangencies.)} Let a
 nonempty compact $(d-1)$-manifold without boundary be mapped into
 $\Omega$ with invariant tangent lines. For a $C^1$ embedding the table
 is an ellipsoid and each component maps onto a confocal ellipsoid
 boundary. This is a corollary of the support assertion. The same
 conclusion holds for a $C^2$ immersion, component by component on the
 compact source, with no convexity or injectivity assumption on its sheets.
+Each component maps diffeomorphically onto its image, although
+different components may have the same image.
 \end{mainthm}
 
 \begin{mainthm}[Space forms]\label{thm:curved}
 Let the table be convex, with compact closure in hyperbolic space or
 with its entire closure contained in an open hemisphere of the sphere.
-For a smooth mirror, completeness in any of the following classes is
-equivalent to the mirror being a projective quadric: polynomial, rational
-or finite algebraic functions of the unit geodesic bivector (with the joint-value
-conventions above), or smooth first integrals algebraic in velocity on
-each interior unit fiber. For a smooth nonquadric mirror the bound
+A $C^2$ mirror is a projective quadric if and only if it admits a
+complete system of algebraic integrals. This equivalence holds for
+polynomial, rational or finite algebraic functions of the unit
+geodesic bivector (with the joint-value conventions above), and
+also for smooth first integrals algebraic in velocity on each
+interior unit fiber. For a $C^2$ nonquadric mirror the bound
 \eqref{eq:rank} holds.
 
-Under the same chart hypotheses the support assertion of
-\tref{thm:caustic} holds for a $C^2$ convex mirror. Its tangent-line
-assertion holds for a smooth convex mirror, with the same compact-source
-and regularity assumptions. Both use the projective confocal pencil of
-\sref{sec:curved}.
+Under the same chart hypotheses both caustic assertions of
+\tref{thm:caustic} hold for arbitrary convex bodies as tables, with
+the same source regularity. Supports, including those of
+lower-dimensional sets, are taken in the chart. Reflection and
+confocality refer to the space-form metric. The projective pencil
+is given by \eqref{eq:dual} and \eqref{eq:ambientpencil} in
+\sref{sec:flat}.
 
 Outside these hypotheses, the whole open hemisphere has billiard map
 of square equal to the identity on regular states.
@@ -257,7 +290,7 @@ and that each \emph{nonsingular irreducible component of the minimal
 complex projective closure} has degree one or two. The smoothness here is not just that
 of the real oval. In the non-Euclidean criterion of Bolotin
 \cite{Bolotin92} one also requires at least one transverse intersection
-of the nonlinear component with the absolute; see
+of the nonlinear component with the absolute, as discussed in
 \cite[p.~1009]{Glutsyuk21}. Building on a method of Tabachnikov for outer
 billiards~\cite{TabOuter}, Bialy and Mironov~\cite{BM17,BM17curved}
 introduced the angular billiard reduction and localized singularities
@@ -271,7 +304,7 @@ on that final surface theorem.
 
 There is a specific obstacle to repeating the planar argument. In the
 plane a unit tangent in a chosen orientation is determined by its mark.
-Differentiating the integral along that tangent field gives zero: the
+Differentiating the integral along that tangent field gives zero because the
 position term vanishes by transport and the normal velocity derivative
 by reflection, as in \cite{Bolotin}. In higher dimension the tangent
 directions at a mark themselves form a sphere. The momenta of
@@ -285,59 +318,69 @@ interior caustics of arbitrary Euclidean convex bodies in 1995, including
 nonsmooth tables and the limiting focal body for every $d\ge3$. See
 also Berger's note added in proof~\cite[p.~110]{Berger}. Neither the
 use of a dense set of marks nor the inclusion of flat or point foci
-enlarges Gruber's result; we prove the equivalence in \sref{sec:support}.
+enlarges Gruber's result. We prove the equivalence in \sref{sec:support}.
 Our alternative proof develops a local reconstruction from dual sections
-that we will need on just an elliptic patch in a space form.
+that works even when we initially have only a positive-measure set
+of definite marks in a space form.
 
 Berger's 1995 local theorem~\cite[pp.~108--110]{Berger} assumes nondegenerate
 second forms at the mirror and incoming hypersurface, and a fixed $C^2$
 outgoing hypersurface germ for an open family of reflected tangents.
-His calculation on p.~110 also discusses nondegenerate outgoing contact;
-this is not a third nondegeneracy assumption in the statement.
-Glutsyuk~\cite[Theorem~1.10]{Glutsyuk20} extended local rigidity to
+His calculation on p.~110 also discusses nondegenerate outgoing contact,
+although the theorem makes no such third assumption.
+Glutsyuk~\cite[Theorems~1.7 and~1.10]{Glutsyuk20} extended local rigidity to
 space forms for transverse hits with the same distinction between the two contacts.
 He also proved confocality for nested strictly convex
 billiards with commuting reflection maps, a conjecture of Tabachnikov.
+Corollary~\ref{cor:commute} below needs only commutation on a dense
+set of lines crossing the inner body and no boundary regularity.
 Fierobe~\cite{Fierobe} studied the corresponding local problems for
 projective, Riemannian and pseudo-Euclidean reflection laws.
-The integrability of the confocal models is classical: see
+The integrability of the confocal models is classical. See
 Veselov~\cite{Veselov88,Veselov} for the Euclidean and non-Euclidean
 systems and Dragovi\'c and Radnovi\'c~\cite{DR} for a survey. For
 symmetry blocks and their momenta compare Jovanovi\'c and
-Jovanovi\'c~\cite[\S5]{JJ}.
+Jovanovi\'c~\cite[\S\S4--5]{JJ}.
 
-\paragraph{Contributions.}
-Theorems~\ref{thm:main}--\ref{thm:partial} give the higher-dimensional
-obstruction, the exhaustive shell classification and the sharp spectrum
-of commuting ranks. In particular we prove necessity for global
-algebraic systems, not just sufficiency of the classical confocal models.
-There is no degree, projective nonsingularity, positive-curvature or
-simple-spectrum assumption. The quartic~\eqref{eq:quartic} is a
-counterexample to replacing completeness by $d-2$ independent commuting
-polynomial integrals, even for a positively curved algebraic mirror. For
-\tref{thm:caustic} the extension beyond the convex theorem and its
-embedded corollary is the passage from setwise invariant tangencies to
-matched patches and then to \emph{every} compact source component of an
-immersion. The hull alone cannot exclude additional sheets.
-\tref{thm:curved} extends the algebraic obstruction and the compact
-caustic results to the indicated space-form charts, including support
-sets with no regular contact assumption. Our proofs of sufficiency check
-rank directly even when several axes coincide.
+The closest result on integrals is the rational rigidity theorem of
+Peng and Wu~\cite{PWrat}. It treats connected $C^2$ mirrors, including
+noncompact patches and mirrors of deficient curvature rank, in all
+three geometries. Its hypothesis is a complete commuting rational
+system on oriented geodesics, or velocity data with one-sided access
+on a dense union of patches. It already gives the connected compact
+rational case and quartics with $d-2$ commuting polynomial integrals.
+We use its idea of joining quadrics by their dual pencils. We give
+the argument here because a common joint value need not give a
+rational invariant on a general mirror.
+
+Theorems~\ref{thm:main} and~\ref{thm:shell} allow algebraic branching
+and detect even systems with isotropic kernel. For several components
+the issue is simultaneous invariance. Theorem~\ref{thm:partial}
+realizes every intermediate maximum even among analytic mirrors.
+In \sref{sec:exp} a single collision suffices because the point
+and normal of our examples satisfy no polynomial constraints beyond
+those imposed by the rotations. On the geometric side the questions are how
+to recover individual sheets from a set of tangent lines, and how
+to recover a quadric from a convex mirror when the spherical depth
+term in the variation of a sight cone changes sign.
 
 \subsection{Structure of the proof}
-Sections~\ref{sec:flight}--\ref{sec:rank} prove the obstruction. After
-a reduction to line fields we find an ordinary cubic contact at a finite
-point. Two of the symplectic coordinates then carry a multivalued
-limiting reflection law. An identity for every short chain survives
-on every branch of that law. Its outputs are Zariski dense in those
-two coordinates; algebraic integrals can therefore use at most the
-remaining $d-2$ symplectic pairs at leading order. A separate argument
-prevents a loss of independence in taking leading terms.
-Section~\ref{sec:systems} constructs complete systems.
-Section~\ref{sec:support} gives an alternative proof of Gruber's theorem, used in
-\sref{sec:shell} to classify holes. Section~\ref{sec:partial} determines
-the sharp rank spectrum. Sections~\ref{sec:curved} and \ref{sec:immersed}
-treat space forms and the tangency problem.
+On a smooth elliptic patch the proof has three steps.
+Sections~\ref{sec:flight}--\ref{sec:contact} pass to line coordinates
+and identify a cubic reflection law. Section~\ref{sec:transport}
+transports real identities to every branch of that law using Taylor
+series at real marks. Section~\ref{sec:rank} tests the leading terms
+on all incoming sheets at once. This costs one symplectic pair.
+For a $C^2$ mirror we first find smooth patches densely and then rule
+out changes of quadric. We give that argument in \sref{sec:regularity}
+for all three metrics together.
+
+Section~\ref{sec:systems} constructs the complete systems.
+The proof of Gruber's theorem in \sref{sec:support} supplies the
+geometric step for shells in \sref{sec:shell} and the reconstruction
+used in space forms. Sections~\ref{sec:partial} and~\ref{sec:curved}
+treat partial integrability and curved charts. We return to immersed
+hypersurfaces in \sref{sec:immersed}.
 
 \section{From flight integrals to algebraic data on lines}\label{sec:flight}
 
@@ -380,16 +423,16 @@ by the Euclidean algorithm. Center at zero. On the formal Taylor root
 the series for $R_z$ has finite order $m$ by this identity. Truncate
 the Taylor root through degree $L-1$, $L>m$, obtaining $p$. Substitute
 $x=ta$, $z=p(ta)+t^L u$ and divide by $t^{L+m}$. There are no negative
-powers: the constant term has the required divisibility by the formal
-equation, the linear term has slope at zero the initial form of $R_z$
-evaluated at $a$, and higher terms have order at least $2L$ before
-division. Near a real $a$ with nonzero slope, implicit uniqueness makes
-the smooth quotient $(f(ta)-p(ta))/t^L$ analytic in $(t,a)$; smooth
+powers. The formal equation gives the required divisibility of the
+constant term. At $t=0$ the linear coefficient is the initial form
+of $R_z$ evaluated at $a$. Higher terms have order at least $2L$
+before division. Near a real $a$ with nonzero slope, implicit uniqueness makes
+the smooth quotient $(f(ta)-p(ta))/t^L$ analytic in $(t,a)$, and smooth
 extension follows by Taylor's integral remainder.
 
 Hence on a fixed real box the homogeneous Taylor terms of degree $j$
 are bounded by $C^{j+1}$. This bound stays exponential on the complex
-unit polydisc: interpolate at $j+1$ equally spaced nodes in each real
+unit polydisc. To see this, interpolate at $j+1$ equally spaced nodes in each real
 interval. For length $l$ and nodes bounded by $B$, the sum of absolute
 basis values in one variable is at most
 $(1+B)^j(j/l)^j 2^j/j!$ for $j\ge1$. Thus the Taylor series converges
@@ -408,11 +451,11 @@ relations continue throughout the connected interior unit phase space.
 \begin{proof}
 In a small flight box use the two intercepts $y,z$ on distinct parallel
 sections as coordinates. At fixed $y$ a scalar integral $F$ is algebraic
-in $z$ because the velocity is the normalized difference; the converse
+in $z$ because the velocity is the normalized difference. The converse
 holds by evaluation at the other section. By \lref{lem:smooth} there is
 separate analyticity. For each integer $m$ the condition on $y$ that
 the functions $z^\alpha F^j$, $|\alpha|+j\le m$, be linearly dependent
-in $z$ is closed: all square evaluation determinants vanish. The union
+in $z$ is closed since all square evaluation determinants vanish. The union
 of these closed sets covers the box. By Baire's theorem one $m$ works
 on an open box. Choose a nonzero evaluation minor of maximal size there,
 with fixed sample points in $z$. On a smaller box express another column
@@ -436,7 +479,7 @@ derivations extend uniquely through a finite algebraic extension by
 implicit differentiation of each minimal equation. Hence independence
 and bracket identities pass to conjugate tuples. Also, for algebraic
 functions of independent coordinates, differential rank equals
-transcendence degree: complete a maximal algebraically independent
+transcendence degree. To see this, complete a maximal algebraically independent
 sublist to a transcendence basis. Its differentials span the coordinate
 differentials by separability, so are independent by the dimension
 count. Differentiating relations then gives the assertion for the list.
@@ -456,14 +499,14 @@ At each nearby reflection the actual adjacent segments evaluate this
 same line germ. It follows that it is conserved also on the virtual
 chains, for each fixed length and sufficiently close marks.
 
-Here we need open families of marked directions, not just long chains
-through individual marks. Fix $N$ and a smaller elliptic graph patch.
+On a smooth elliptic patch we need open families of marked
+directions for chains of every fixed length. Fix $N$ and a smaller elliptic graph patch.
 Use successive horizontal marks $Y-hU,Y$ with $Y$ in the patch, $U$
 in an open set of the horizontal unit sphere and $0<h<\epsilon_N$.
 After shrinking, the short-gap calculation \eqref{eq:gap} keeps the
 next $N$ hits in the patch, all transverse. These are local coordinates
 on an open set of real marked initial data $(x,v)$ of dimension
-$n+(n-1)+1=2n$: solving for the preceding transverse intersection
+$n+(n-1)+1=2n$, since solving for the preceding transverse intersection
 recovers $h,U$. At an inner boundary choose the patch clear of all other
 components and shrink $\epsilon_N$ so all these virtual lines lie in
 the common two-section neighborhood above. The equalities on the
@@ -471,7 +514,7 @@ physical germs then give common joint endpoint values on this same
 full-dimensional family.
 
 More precisely, each intermediate line depends locally diffeomorphically
-on the initial marked data: projection solves for a transverse hit, and
+on the initial marked data since projection solves for a transverse hit, and
 each reflection is locally invertible. Thus the ordinary loci for all
 finitely many lines pull back to dense \emph{open} sets. For class (iii)
 the finite joint fibers vary continuously on the simple locus, so
@@ -484,6 +527,10 @@ intersection of merely dense sets, or identification of unrelated
 local flight labels, is involved.
 
 \section{A finite contact and its reflection law}\label{sec:contact}
+
+In this section and through \sref{sec:rank} the mirror patch is
+smooth. The local argument will later be applied on smooth parts
+of a $C^2$ boundary.
 
 \subsection{Finding the contact}
 In fixed affine coordinates write a mirror as $z=f(Y)$, and let
@@ -507,7 +554,7 @@ divide in the last variable. The linear remainder vanishes at two
 distinct roots for generic other variables, so $H$ divides $CG$.
 Over $\R$ the definite form $H$ is irreducible even for $n=2$ and
 is not proportional to $G$. Thus $H$ divides $C$. On an open umbilic
-patch the normal and immersion satisfy $\dd N=\mu\,\dd X$; commuting
+patch the normal and immersion satisfy $\dd N=\mu\,\dd X$. Commuting
 derivatives makes $\mu$ constant since $n\ge2$. Ellipticity makes it
 nonzero, so the patch is spherical and differentiation of its quadratic
 equation gives the same divisibility. The condition is closed where
@@ -540,15 +587,15 @@ equation for the graph with height derivative $g\ne0$.
 At a centered horizontal tangent plane its normalized equation is
 $z=Q_2(Y)+z\ell_1(Y)+a z^2$, with $Q_2$ definite and $\ell_1$ linear.
 The homogenized matrix is nonsingular since the homogenizing variable
-pairs with $z$. Two such equations on a common patch coincide: their
+pairs with $z$. Two such equations on a common patch coincide. Their
 two-jets fix $Q_2$, and subtraction and division by $z$ would otherwise
 give a plane. Hence there is one quadric on the component. Its second
-form is everywhere nonsingular: on a tangent hyperplane to the homogeneous
+form is everywhere nonsingular since on a tangent hyperplane to the homogeneous
 cone the radical of the polar form is just the radial line, removed
 by an affine slice. At a limit point the two-jets still agree, so the
 elliptic component is also closed. The mirror is a whole compact affine
 component by openness and compactness. Diagonalizing the quadratic part
-and completing squares leaves only an ellipsoid: a kernel direction
+and completing squares leaves only an ellipsoid. Indeed a kernel direction
 gives an unbounded graph and an indefinite part gives unbounded sheets.
 \end{proof}
 
@@ -615,7 +662,7 @@ $2^{N-1}$ distinct last lines.
 \end{lemma}
 \begin{proof}
 Use the positive square root on $I=(-1/2,1)$. There $w_+>1$,
-$w_-<-2$; the maps $T_\pm$ are injective with disjoint images in $I$.
+$w_-<-2$, and the maps $T_\pm$ are injective with disjoint images in $I$.
 The final ratios are distinct. Of the roots $a,b,-a-b$ of a secant
 with $a/b\in I$, the first has uniquely smallest modulus, and the
 three are distinct. A last line therefore allows at most two ordered
@@ -647,13 +694,13 @@ extension of the coefficient field containing the germs.
 \begin{proof}
 Suppose a nonzero polynomial vanishes there. Give $M,J$ weights $2,3$.
 Its top part of weight $m$ becomes $B^m P(u)$ in \eqref{eq:secant},
-with $P\not\equiv0$: the parametrization is dominant, since a generic
+with $P\not\equiv0$ because the parametrization is dominant, since a generic
 cubic secant has three distinct nonzero roots. Take $j$ minus steps
 followed by $l$ plus steps. Then $|B|\ge2^j|b|$. Along a subsequence
 the ratio just before the plus steps tends to $u_0\in[-1/2,0]$.
 For each fixed $l$, dividing by $B^m$ and passing to this same limit
 gives $P(T_+^l(u_0))=0$. After one step the ratios lie in $(0,1)$,
-where $T_+(u)>u$: a fixed point would give
+where $T_+(u)>u$. Indeed a fixed point would give
 $(u+1/u)^2+(u+1/u)-6=0$, and the inequality holds near zero.
 This gives infinitely many distinct roots, a contradiction.
 
@@ -694,7 +741,7 @@ side.
 
 Expand in $h$ and take Taylor series in $Y$. At each order of $h$ the
 recursion uses coefficients in $\C[[Y]][U]$ localized at the normal
-square, $H_Y(U,U)$ and any chart components being divided out: at
+square, $H_Y(U,U)$ and any chart components being divided out. At
 gap zero all successive marks and directions coincide. For unit lines
 also allow the initial length and its inverse, propagated by the
 length-preserving reflections. Its initial square is
@@ -702,7 +749,7 @@ $U^2+(\dd f_Y U)^2$. Thus a real identity gives zero coefficients for
 generic $U$, including after complex change of frame. To see the sign
 choice explicitly, the square root at $Y=0$ continues along paths
 avoiding $U^2H_0(U,U)=0$. A loop around a simple zero of $U^2$ off
-the Hessian cone interchanges the signs; such a zero exists by
+the Hessian cone interchanges the signs. Such a zero exists by
 nonproportionality in \eqref{eq:flex} and reality of the forms. The
 complement of the exclusions is path connected by complex line segments
 with small detours. Equivalently one can start with the two real
@@ -714,7 +761,7 @@ Now set
 \end{equation}
 Let $E$ be the field of meromorphic germs in the generic parameters
 $b,Z,W$. Make the first two substitutions in \emph{each separate
-coefficient} of $h$ over $E((t))$: in particular
+coefficient} of $h$ over $E((t))$. In particular
 $H_Y(U,U)=6ctb+O(t^2)$ is invertible there. Only then substitute for
 $h$, obtaining a series in $E((t))[[\delta]]$. Direct substitution
 at $t=0$ in the localized gap coefficients would not be legitimate.
@@ -742,7 +789,7 @@ of $t$. Thus the cleared identity, zero in the target, is already zero
 in the source.
 
 At each fixed order of $t$ the resulting $\delta$-series is the Taylor
-series of an analytic germ in $r$ at $1$: only model roots, arithmetic
+series of an analytic germ in $r$ at $1$ since only model roots, arithmetic
 operations and inversion of simple-root derivatives are needed at each
 order. This does not imply convergence in $t$. Continue these individual
 coefficients first to
@@ -754,13 +801,13 @@ not the mirror, have been continued.
 
 \begin{remark}\label{rem:dominance}
 The leading input map $(b,r,Z,W)\mapsto(A,D,J,M)$ has full rank
-generically by \eqref{eq:secant}. Each output map does too: reverse
+generically by \eqref{eq:secant}. Each output map does too. One can reverse
 \eqref{eq:rec} at a simple root, then recover a pair from its secant.
 Thus a nonzero line denominator is not identically zero after these
 substitutions. For a nonquadric convex table the proof only uses
 common values at endpoints of short physical chains. More generally a
 containing ball selects an elliptic patch on the domain side of an
-outer component; the side cannot change on its elliptic component.
+outer component. The side cannot change on its elliptic component.
 \end{remark}
 
 \subsection{Formal degrees and analytic continuations}
@@ -771,7 +818,7 @@ horizontal marks $Y_0,Y_1$ set
  K_0=\operatorname{Frac}\C[[Y_0,Y_1]],\qquad
  K_1=\operatorname{Frac}\big(\C(U)[[Y,h]]\big).
 \]
-The substitution $Y_1=Y$, $Y_0=Y-hU$ embeds $K_0$ into $K_1$: at each
+The substitution $Y_1=Y$, $Y_0=Y-hU$ embeds $K_0$ into $K_1$ since at each
 power of $h$ distinct monomials in the difference give distinct monomials
 in $U$. Recursion \eqref{eq:gap} in $K_1$ gives horizontal output marks
 and final line slopes and intercepts, without unit normalization.
@@ -786,7 +833,7 @@ of a real short-chain germ at a common complex input.
 \begin{proof}
 A polynomial relation over $K_0$ can be cleared to have two-mark
 power series coefficients. They specialize injectively under
-\eqref{eq:twoscale}: the weight-$(1,3)$ parameters of the two marks are
+\eqref{eq:twoscale} since the weight-$(1,3)$ parameters of the two marks are
 $(br,Z-b\delta W;b,Z)$, free for $b\delta\ne0$. The least-weight
 nonzero part of a coefficient cannot disappear. The proof of
 Proposition~\ref{prop:transport} carries the relation to every lift,
@@ -834,7 +881,7 @@ small generic box in $z$, each entry at $\delta_t z$ has a Laurent
 series in $t^{1/e}$ with analytic coefficients, for a common integer
 $e$. Here is a justification including possible ramification at the
 contact. A generic constant linear combination separates the finitely
-many conjugate tuples and generates the field: interpolation at its
+many conjugate tuples and generates the field. Indeed interpolation at its
 distinct values expresses the entries with coefficients fixed by
 conjugation. In a cleared equation for this generator avoid the zeros
 of the first nonzero dilation coefficients of the leading coefficient
@@ -851,7 +898,7 @@ and $f$ for its first coefficient on one embedding. The order is finite
 by injectivity and the open chart image. The least-order terms in a
 cleared scalar equation show that $f$ is algebraic over $\C(z)$.
 Replacing $t$ by $t\lambda$ for $\lambda$ near $1$ shows that $f$ is
-weighted homogeneous of weight $\nu(F)$; no local sheet permutation
+weighted homogeneous of weight $\nu(F)$, as no local sheet permutation
 occurs. Substitution of $z+O(t)$ in scaled coordinates preserves this
 initial at generic $z$. All differentials in the next argument are in
 $z$ after pullback, not in $t$.
@@ -901,9 +948,8 @@ embedding $\sigma$ has a polynomial test in the original entries whose
 initial is not algebraic over $\C(A,D)$. Make a finite list $P_j$ of
 these tests. For each take a polynomial $R_j(L,T)$ in line coordinates
 and $T$, nonzero over $\FF$, vanishing on $P_j(F)$ on every sheet,
-multiplying equations for different components if needed. For each
-short chain the following identity holds in independent indeterminates
-$q_j$:
+multiplying equations for different components if needed. For
+independent indeterminates $q_j$ every short chain satisfies
 \begin{equation}\label{eq:norm}
  \prod_\sigma\left(\sum_j q_j
  R_j\big(L_N,P_j(F^\sigma(L_0))\big)\right)=0.
@@ -915,7 +961,7 @@ equation are preserved at a single reflection.
 
 Clear the denominators and apply Proposition~\ref{prop:transport}.
 By Remark~\ref{rem:dominance} those denominators are nonzero generically.
-Use the same incoming expansions at generic $(b,r,Z,W)$ for all words;
+Use the same incoming expansions at generic $(b,r,Z,W)$ for all words, for which
 the scaled input is $z+O(t)$. For each word a factor of
 \eqref{eq:norm} must vanish as a polynomial in the $q_j$ over the
 field of series with germ coefficients. For that embedding choose its
@@ -932,7 +978,7 @@ factor gives
              H_\sigma(A,D,J_N,M_N,a_\sigma)=0
 \]
 on the model last line. As a polynomial in $J',M'$ the specialization
-at $a_\sigma$ is \emph{nonzero}: otherwise a nonzero coefficient in
+at $a_\sigma$ is \emph{nonzero}. Otherwise a nonzero coefficient in
 $\C[A,D,T]$ would make $a_\sigma$ algebraic over $\C(A,D)$.
 Although the successful embedding may change with the word, the product
 of these nonzero polynomials over \emph{all} embeddings is one nonzero
@@ -962,13 +1008,16 @@ exact tangent slope
  J=\Phi_t(b;A,D)-bM,
 \]
 where $f_{\rm gr}$ denotes the graph function. Thus $M=3cb^2+O(t)$
-and $A,D,b$ are free. Tangent vanishing holds formally: on each real
+and $A,D,b$ are free. Tangent vanishing holds formally. On each real
 unit tangent sphere it is a polynomial identity, extended using
 stereographic coordinates in a smooth frame and then Taylor expanded
 in the mark. Its leading term forces $f(A,D)=0$, a contradiction.
 Unlike a meromorphic quotient, the polynomial can be evaluated directly
-even on this special incidence. This completes the obstruction in
-\tref{thm:main}.
+even on this special incidence. We have proved both obstructions
+for smooth mirrors. More locally, on any smooth elliptic patch
+under either contrary hypothesis, \eqref{eq:flex} is impossible
+throughout, so the patch lies on a nonsingular quadric by the proof
+of \lref{lem:flex}. We use this local statement in \sref{sec:regularity}.
 
 \section{Complete polynomial systems}\label{sec:systems}
 
@@ -988,7 +1037,7 @@ $U_t U_q=(U_t-U_q)/(q-t)$ gives
  M_t n_q=U_tx\frac{a_t-1}{q-t}+(1-a_t)\frac{(U_t-U_q)x}{q-t}
          =\frac{a_t-1}{q-t}\,n_q .
 \]
-At $t=q$ this agrees with the rank-one matrix $M_q=n_qn_q^T$:
+At $t=q$ this agrees with the rank-one matrix $M_q=n_qn_q^T$ since
 \[
  \lim_{t\to q}\frac{a_t-1}{q-t}=-a'_q=|U_qx|^2,\qquad
  M_q n_q=|U_qx|^2 n_q .
@@ -1050,7 +1099,7 @@ containment. Perspective takes convex combinations to combinations
 reweighted by the positive depths, reversibly, so $W_x$ is compact
 convex. A maximizing $y$ for $a\ne0$ lies in the supporting plane through
 $x$ normal to $a+h(a)N$. Thus its line misses the ambient interior of
-$K$. Reflecting the line and directing it inwards gives slope $-w$;
+$K$. Reflecting the line and directing it inwards gives slope $-w$, and
 the test requires only that this line meet $K$. Hence $h(-a)\ge h(a)$
 and conversely, using the same $N$ throughout. Separation gives
 \begin{equation}\label{eq:sym}
@@ -1073,7 +1122,7 @@ the relative interior of a flat body. This gives our dense-mark test.
 
 The conclusions agree as well. For outer shape $A$ let
 $a_*=\lambda_{\min}(A)$. Gruber's interior confocal solids correspond
-to $D=A-\mu I>0$ in \eqref{eq:focal}; his additional caustic is
+to $D=A-\mu I>0$ in \eqref{eq:focal}. His additional caustic is
 \[
  \bigcap_{0<\mu<a_*}\overline{\EE(A-\mu I)}
               =(A-a_* I)^{1/2}\B .
@@ -1082,7 +1131,7 @@ Indeed $\sum_i x_i^2/(a_i-\mu)\le1$ in an eigenbasis forces every
 minimum-block coordinate to vanish as $\mu\uparrow a_*$. On the
 remaining coordinates the limiting inequality is necessary and
 sufficient by monotonicity. This is exactly singular $D$, including
-$D=0$; compare \cite[(20)--(21), p.~193]{Gruber}.
+$D=0$, as in \cite[(20)--(21), p.~193]{Gruber}.
 
 \subsection{Regularity from the sight cone}
 For the alternative proof work on $S$ for $m=d$ and on $S\setminus H$
@@ -1098,12 +1147,12 @@ It has dimension $d$ or $m+1$, respectively, in its span. At tested
 points \eqref{eq:sym} implies that its relative volume centroid points
 along $-N$ and is nonzero by strict separation. In smooth local frames
 of the spans the cones vary locally Lipschitz continuously in Hausdorff
-distance: parametrize by $s(y-x)/|y-x|$, $0\le s\le1$. For proper $H$
+distance. Parametrize them by $s(y-x)/|y-x|$, $0\le s\le1$. For proper $H$
 use a basis of $H-H$ and the normalized perpendicular displacement from
 $H$. A nondegenerate simplex persists locally, giving an inscribed ball
 of uniformly positive relative radius. For convex sets at distance
 $\epsilon$ with such radius $r$, the symmetric difference has volume
-$O(\epsilon)$: adding an $\epsilon$-ball lies in the dilation by
+$O(\epsilon)$ since adding an $\epsilon$-ball lies in the dilation by
 $1+\epsilon/r$ about an inball center. The volumes and first moments
 are therefore locally Lipschitz. The centroid never vanishes, since
 any supporting normal at $x$ strictly separates the nonzero directions
@@ -1123,7 +1172,7 @@ map is differentiable on a dense set, in fact almost everywhere. For a
 scalar component take directional derivatives in every rational direction.
 They exist almost everywhere by absolute continuity on lines and Fubini.
 Each equals the corresponding linear combination of the coordinate
-derivatives almost everywhere: integration by parts on lines gives equal
+derivatives almost everywhere, since integration by parts on lines gives equal
 integrals against every smooth compactly supported test function, which
 determines a locally bounded function up to a null set (approximate box
 indicators and use iterated one-dimensional differentiation of integrals).
@@ -1145,7 +1194,7 @@ derivative of $a\cdot(y-x)/t$ is
                        (a+h w)\cdot Au-a\cdot u/t.
 \end{equation}
 The right derivative of the maximum is the maximum of these derivatives
-over the maximizing set. Fixed maximizers give the lower bound; a
+over the maximizing set. Fixed maximizers give the lower bound and a
 convergent subsequence of new maximizers gives the upper bound by the
 uniform first-order expansion on the compact set. If $Au=0$ for some
 $u\ne0$, the right derivatives for $a=u$ and $a=-u$ have strictly
@@ -1153,7 +1202,7 @@ opposite signs for \emph{all} maximizing depths. This contradicts
 \eqref{eq:sym}. Thus $A>0$ at every such point.
 
 For $a\cdot u=0$ put $b=Au$. The two opposite maximizing faces in
-$W_x$ are negatives of one another; the depths need not agree.
+$W_x$ are negatives of one another, although the depths need not agree.
 Equality of the derivatives yields
 \begin{equation}\label{eq:faces}
  \max_{a\cdot w=h}(a+hw)\cdot b
@@ -1163,15 +1212,15 @@ Equality of the derivatives yields
 At fixed $x$ move $a$ on $a\cdot A^{-1}a=1$ with velocity $b$. The
 right derivative of $|a|^2+h(a)^2$ is twice the maximum in
 \eqref{eq:faces}, since $h\ge0$. A continuous function with nonnegative
-right derivative is nondecreasing: add $\epsilon$ times the parameter,
+right derivative is nondecreasing. To see this, add $\epsilon$ times the parameter,
 so a maximum on any closed subinterval occurs only at its right end,
 then let $\epsilon$ decrease to zero. Reverse the paths as well. The
 level is connected since $n\ge2$, and homogeneity gives
 \begin{equation}\label{eq:perspell}
              h(a)^2=a\cdot G_x a,\qquad G_x=\lambda(x)A^{-1}-I\ge0.
 \end{equation}
-Quadraticity extends by continuity to every working mark: recover the
-matrix entries by polarization in a local frame. By equality of support
+Polarization in a local frame recovers the matrix entries, so
+quadraticity extends by continuity to every working mark. By equality of support
 functions $W_x=G_x^{1/2}\B_E$, allowing zero eigenvalues. In full
 dimension $G_x$ is positive definite.
 
@@ -1181,19 +1230,19 @@ projectively injective on $H$ since its center is outside the projective
 span. Its image of $K$ is an $m$-dimensional ellipsoid by
 \eqref{eq:perspell}. Pull its equation back to $H$. A quadratic vanishing
 on the boundary of a bounded convex body and nonzero at a relative
-interior point has definite quadratic part there: along every line
+interior point has definite quadratic part there. Along every line
 through the point the opposite boundary roots force the leading
 coefficient to have sign opposite the constant. Completing squares
 therefore recovers the ellipsoid, including an interval for $m=1$.
 For $m=0$ there is nothing to prove.
 
 Suppose $m=d$. Globally the ellipsoidal views already imply that $K$
-is an ellipsoid by Bianchi and Gruber~\cite[Theorem~2, p.~345]{BG}:
+is an ellipsoid by Bianchi and Gruber~\cite[Theorem~2, p.~345]{BG} since
 every support line of $K$ meets the enclosing surface. Compare also
 Berger's dual-section argument~\cite[\S3, pp.~114--115]{Berger}.
-We give the local gluing step explicitly because in \sref{sec:ambient}
-only an open patch of viewpoints is initially available and it need
-not meet every support line. Translate an interior point of $K$ to zero. In the
+We give the local gluing step explicitly because in \sref{sec:flat}
+the available viewpoints initially form only a set of positive
+measure, which need not meet every support line. Translate an interior point of $K$ to zero. In the
 dual projective coordinates $[p:\eta]$ let
 \[
   K^\circ=\{p:p\cdot y\le1\ (y\in K)\},\qquad H_x:\ p\cdot x=\eta.
@@ -1203,7 +1252,7 @@ $s\ge h(a)$ by testing $p\cdot(y-x)$. The section boundary has equation
 \begin{equation}\label{eq:section}
                        q_x=s^2-a\cdot G_x a=0.
 \end{equation}
-There is no other projective branch: for $s>0$ a nonzero null covector
+There is no other projective branch. For $s>0$ a nonzero null covector
 supports $K$ at height $\eta>0$, and for $s<0$ negate it. The section
 is bounded and contains $N/(N\cdot x)$ in its relative interior. Thus
 it is an ellipsoid by the opposite-root argument.
@@ -1215,10 +1264,10 @@ a nonzero multiple of $q_x$ on every $H_x$.
 \end{lemma}
 \begin{proof}
 If the affine line through $x,y$ misses $K$, then $H_x\cap H_y$ meets
-the interior of $K^\circ$ at $\eta=1$: project along the line, strictly
+the interior of $K^\circ$ at $\eta=1$. To see this, project along the line, strictly
 separate the projected point from the projected compact convex set, and
 normalize to value one. The same holds for a plane missing $K$. Thus
-on that pair intersection the two forms are proportional and nonzero:
+on that pair intersection the two forms are proportional and nonzero since
 they cut out the same full relative ellipsoid of dimension $d-2\ge1$.
 A quadratic vanishing on its boundary is proportional to its equation,
 by transforming to the unit sphere and testing opposite points and all
@@ -1233,7 +1282,7 @@ chosen together with zero so no three are collinear. The limiting
 planes lie in the supporting plane separated from $K$. The conditions
 persist for $x$ near $x_0$ in place of $x_0$. Rescale the reference
 forms to agree on their pair intersections. A unique quadratic extends
-them: use the three independent defining forms of the reference
+them. Use the three independent defining forms of the reference
 hyperplanes as the first three coordinates. Every quadratic monomial
 misses one of these coordinates and the specified coefficients agree.
 Rescale $q_x$ by triple consistency. On $H_x$ the difference vanishes
@@ -1247,7 +1296,7 @@ Every point of $\partial K^\circ$ lies in some $H_x$, since its support
 plane meets $K\subset\Omega$ and thus meets $S$. The global quadratic
 therefore vanishes on $\partial K^\circ$, making it an ellipsoid by the
 opposite-root test at an interior point off the quadric. Polarity gives
-an ellipsoid $K$ as well: if the polar has center $b$ and shape $F>0$,
+an ellipsoid $K$ as well. Indeed if the polar has center $b$ and shape $F>0$,
 the double polar inequality is $b\cdot y+\sqrt{y^TFy}\le1$. Since
 $b^TF^{-1}b<1$, squaring gives a definite ellipsoid with no extra
 branch. Equality with the double polar follows by separation.
@@ -1260,7 +1309,7 @@ reflection in $N^\perp$. For $D>0$ the inertia of $L$ is $(1,d-1)$
 by exteriority and congruence. For $m<d$ and $x\notin H$ the inertia
 modulo the radical is $(1,m)$, using the independent variables $x\cdot p$
 and the $m$ components of $D^{1/2}p$. For $m\ge1$ a form with this same
-cone is proportional: set the positive coordinate to one, vary the
+cone is proportional. Set the positive coordinate to one, vary the
 negative coordinates over their unit sphere and the radical freely.
 The sphere test kills all remaining coefficients, including the mixed
 radical terms. Since $N^TLN>0$ by strict separation, evaluation at $N$
@@ -1288,7 +1337,7 @@ required reflection property. This proves the support part of
 
 \begin{remark}
 For an arbitrary compact set tested only at perspective maxima the
-argument determines its convex hull: positive depth weights do not
+argument determines its convex hull because positive depth weights do not
 change the maxima. In full dimension every boundary point of the
 ellipsoidal hull must belong to the set by exposedness. Arbitrary
 additional interior points cannot be excluded by this test, since the
@@ -1298,13 +1347,14 @@ requires a different argument, given in \sref{sec:immersed}.
 
 \section{From completeness to confocal shells}\label{sec:shell}
 
-By \eqref{eq:rank} every component of the boundary of a complete table
-is an ellipsoid. There are finitely many by compactness and local
-charts. Their interiors are nested or disjoint: each surface is
+Suppose $k-s=n$. By the obstruction of \sref{sec:rank}, with
+its $C^2$ extension in \sref{sec:regularity}, every boundary
+component is an ellipsoid. There are finitely many by compactness and local
+charts. Their interiors are nested or disjoint since each surface is
 connected and lies on one side of each of the others. In the complement
 of the surfaces, each region inside a given ellipsoid and outside its
 immediate children is connected, by detouring around the finitely many
-disjoint inner bodies; likewise for the unbounded region. The domain
+disjoint inner bodies, and likewise for the unbounded region. The domain
 fills one bounded region, since a proper open subset would have boundary
 in it. Thus there is one outer and a collection of disjoint inner bodies.
 We must show that an inner tangent line reflects to an inner tangent
@@ -1320,13 +1370,13 @@ $B>0$. A unit line through $P$ with direction $v$ has discriminant
 Write $\mathcal I_B=\{(x,v):x^TBx=1,\ v^2=1\}$ and let
 $\pi_B:\mathcal I_B\to\LL$ forget the mark, sending $(x,v)$ to the
 oriented line through $x$ with direction $v$. Over the dense open
-$v^TBv\ne0$ this map is finite of degree two: substitute $x=P+sv$
+$v^TBv\ne0$ this map is finite of degree two. Substitute $x=P+sv$
 and divide the hit equation by its leading coefficient to get a monic
 quadratic in $s$. The signed coordinate $\delta=x^TBv$ satisfies
-$\delta^2=J_B$; the cover is unramified off $J_B=0$ on this open.
-For $v^TBv=0$ the hit equation may drop degree or vanish identically;
+$\delta^2=J_B$. The cover is unramified off $J_B=0$ on this open.
+For $v^TBv=0$ the hit equation may drop degree or vanish identically, so
 we assert no global finiteness. The incidence
-is irreducible: the two factors, the ellipsoid and
+is irreducible since the two factors, the ellipsoid and
 the unit sphere, are irreducible rational quadrics (project from a
 point of each). Write $S$ for interchange of the marks, $R$ for
 reflection at a mark, and $T=SR$. Then $STS=T^{-1}$, and
@@ -1335,7 +1385,7 @@ reflection at a mark, and $T=SR$. Then $STS=T^{-1}$, and
  x'=x+\frac{2\delta}{(v')^TBv'}v',\qquad \delta'=\delta.
 \end{equation}
 These maps are birational. At real grazing $T$ is analytic, fixes
-$\delta=0$ pointwise and has unipotent derivative: its displacement
+$\delta=0$ pointwise and has unipotent derivative because its displacement
 is divisible by $\delta$, which it fixes.
 
 \begin{lemma}\label{lem:period}
@@ -1378,7 +1428,7 @@ not yield a coprime identity over the function field. Factor into monic
 irreducibles there. A factor coincides with the $T^N$ pullback of a
 factor. Repetition of an ordered pair gives a periodic factor, and its
 rational coefficients are invariant by \lref{lem:period} at real grazing.
-The deck involution acts transitively on factors: an orbit product
+The deck involution acts transitively on factors since an orbit product
 descends to the base and divides the irreducible equation. Since
 $STS=T^{-1}$, all factors are invariant. This proves the first claim.
 
@@ -1390,7 +1440,7 @@ the distinct scalar values. Its coefficients are rational by conjugation
 and are preserved on the ordinary part of each reflection incidence,
 hence identically as rational functions. In either case take $K$ to be
 the field generated over $\C$ by these finitely many coefficients.
-The equations are separable; we do not need $K$ to be Poisson commutative.
+The equations are separable. We do not need $K$ to be Poisson commutative.
 \end{proof}
 
 \subsection{An invariant detecting inner tangency}
@@ -1399,18 +1449,18 @@ contact $P=x$ its local equation has
 \begin{equation}\label{eq:char}
              \dd J_B=-2(v^TBv) Bx\cdot\dd P\ne0.
 \end{equation}
-It is irreducible: over the contact $x$ the unit tangent directions
+It is irreducible. Indeed over the contact $x$ the unit tangent directions
 form a generically irreducible quadric in $d-1\ge2$ coordinates, and
 the contact is generically unique. More explicitly, on an open rational
-chart of contacts solve the linear tangent constraint for one component;
-the remaining nondegenerate quadratic equal to one is irreducible even
+chart of contacts solve the linear tangent constraint for one component.
+The remaining nondegenerate quadratic equal to one is irreducible even
 over the algebraic closure of the contact field. Special contact fibers
 have no larger dimension, since the unit equation on the hyperplane is
 never identically satisfied. The unoriented assertion follows also by
 using projective tangent directions, a projective bundle. In affine line
 charts directions with $v^TBv=0$ require in addition $P^TBv=0$ for
 vanishing, so give no extra divisor. The real tangencies are dense in
-these algebraic divisors: a smooth real open patch has full dimension
+these algebraic divisors since a smooth real open patch has full dimension
 by local analytic coordinates and complexification.
 
 \begin{proposition}\label{prop:detect}
@@ -1421,13 +1471,13 @@ whose zero divisor contains $D$.
 Use the field $K$ of \lref{lem:descend}. Suppose every nonzero element
 has order zero along $D$, the order being the exponent of a local
 defining factor in numerator minus denominator. Then the residue map at
-the \emph{generic divisor} embeds $K$ into $\C(D)$: every element of
+the \emph{generic divisor} embeds $K$ into $\C(D)$ since every element of
 $K^*$ is a unit there. This is not evaluation at a point. On a smooth
 real patch of $D$ avoid just the poles of the finitely many defining
 coefficients and the poles and zeros of their nonzero discriminants.
 The scalar roots are then simple analytic germs. Take the entries of
-one independent commuting joint branch, continued from an ordinary
-nearby line by these simple roots; their joint identities persist.
+one independent joint branch with isotropic kernel, continued from an ordinary
+nearby line by these simple roots. Their joint identities persist.
 
 In the field obtained by adjoining these germs to $K$, take order in
 a local defining coordinate of $D$, with meromorphic coefficients along
@@ -1437,7 +1487,7 @@ a unique term of least order (constant or leading, respectively), since
 every nonzero coefficient has order zero. Thus the residue map is still
 injective on this extension. In particular no nonzero polynomial in the
 independent entries vanishes identically on restriction. Their residues
-are algebraic over $\C(D)$ and have differential rank $n$ generically
+are algebraic over $\C(D)$ and have differential rank $k$ generically
 by separability. We have not required simultaneous pointwise regularity
 of all elements of either field.
 
@@ -1446,16 +1496,22 @@ At a grazing point it fixes each simple local branch by continuity.
 Divide the reflection identity by $\delta$ and let $\delta$ tend to
 zero in the marked incidence. Comparing the two lines at the same mark
 gives the displacement $(0,-2Bx/(Bx)^2)$ after division. Its contraction
-with $\omega$ is proportional to \eqref{eq:char}. Thus the restricted
-differentials kill the characteristic line $(TD)^\perp$, or equivalently
-all $n$ Hamiltonian vectors are tangent to $D$. If independent they
-span a Lagrangian plane in $TD$, which must contain $(TD)^\perp$ by
-taking symplectic orthogonals. A nontrivial combination of the
-differentials then vanishes on $TD$, contradicting the restricted rank.
+with $\omega$ is proportional to \eqref{eq:char}. Thus the characteristic line $(TD)^\omega$ lies in
+$\ker\dd F$ for this branch. Isotropy gives
+\[
+   (TD)^\omega\subset\ker\dd F\subset(\ker\dd F)^\omega
+             =\operatorname{span}\{X_{F_i}\}_{i=1}^k .
+\]
+The isotropy identity persists here since the restrictions already
+have rank $k$ and all larger bracket minors vanish by continuation.
+Pairing a nonzero characteristic vector with $TD$ now gives a
+nontrivial linear dependence among the restricted differentials.
+This contradicts their rank. In particular the argument also works
+when the Hamiltonian vectors do not commute.
 
 Take a common invariant $H$ of nonzero order, inverting it if necessary.
 The product $H(P,v)H(P,-v)$ has twice the positive order and is still
-invariant: \eqref{eq:marked} commutes with reversing the direction at
+invariant since \eqref{eq:marked} commutes with reversing the direction at
 the mark. It descends to unoriented lines, since normalizing a direction
 by a nonzero component leaves just the two signs of a length square
 root in passing back to unit directions.
@@ -1472,7 +1528,7 @@ defines a section of $\pi_B$ in its unramified locus. On this section
 $T$ is an analytic
 diffeomorphism, with inverse by the preceding hit. Some positive power
 of this map preserves the entire real family of inner tangents. Indeed
-that lifted family is a compact connected analytic hypersurface: the
+that lifted family is a compact connected analytic hypersurface. The
 unit tangent fibers of the inner ellipsoid are connected since $d\ge3$.
 All its successive images lie in the same finite algebraic zero divisor
 of the pulled-back invariant of Proposition~\ref{prop:detect}. A local
@@ -1495,20 +1551,20 @@ Then every outer reflection of an inner tangent is an inner tangent.
 \end{lemma}
 \begin{proof}
 Use projective directions, so no restriction on $v^2$ is needed.
-Formula~\eqref{eq:marked} works before normalizing $v$; in a direction
+Formula~\eqref{eq:marked} works before normalizing $v$. In a direction
 chart $\delta'=\delta+O(\delta^2)$. Thus $T$ is a local analytic
 isomorphism at this fixed point with unipotent derivative. The analogue
 of $\pi_B$ forgetting the mark in projective direction coordinates is
 finite on $v^TBv\ne0$ by the same monic quadratic, even at ramification.
 Every hypersurface component of $Q=0$ through the point therefore
-belongs to the zero divisor of the pulled-back invariant: it projects
+belongs to the zero divisor of the pulled-back invariant since it projects
 to full dimension in $D$, not into a codimension-two exception.
 
 For precision, take rational coordinates on the marked projective
 incidence, projecting the quadric from a point on it not in the tangent
 plane at $x$ and using affine direction coordinates. After cancellation the
 zero divisor has only finitely many irreducible polynomial factors
-through the fixed point. The birational map permutes these components:
+through the fixed point. The birational map permutes these components because
 it and its inverse are local isomorphisms there, so a component cannot
 be contracted, and invariance preserves positive order. Some power
 therefore preserves the union of the components of $Q=0$ through the
@@ -1523,13 +1579,13 @@ In centered coordinates $(y,s)$ choose a generic last axis so its
 restriction there is nonzero and the leading coefficient in $s$ is
 constant. On $y=ta$ for generic $a$ the discriminant is not identically
 zero. The roots near $s=0$ over a punctured disk are simple and tend
-to zero; a finite power substitution kills their permutations and
+to zero. A finite power substitution kills their permutations and
 boundedness removes the puncture. They are the required arcs. To see
 that these tests suffice uniformly, isolate the roots tending to zero
 by a small circle in the $s$-plane free of roots for all small $y$.
 On each generic radial disk one can continue the vanishing along all
-these roots, detouring around the finitely many discriminant zeros;
-no root crosses the circle. Density of such disks and continuity of
+these roots, detouring around the finitely many discriminant zeros.
+No root crosses the circle. Density of such disks and continuity of
 the roots as a multiset give vanishing of $Q\circ T$ on the whole germ.
 
 The product of \eqref{eq:inner} on the two lines reflected at the two
@@ -1542,10 +1598,10 @@ must vanish identically, and reversal exchanges them. Both vanish.
 \end{proof}
 
 In the case of \lref{lem:complexhit}, Gruber's theorem~\cite{Gruber},
-in the form proved in \sref{sec:support}, now gives confocality:
+in the form proved in \sref{sec:support}, now gives confocality since
 the tested lines for the solid inner ellipsoid are exactly its tangents.
 We treat the failure of
-\eqref{eq:special} separately; in this step periodicity alone suffices.
+\eqref{eq:special} separately. In this step periodicity alone suffices.
 
 \subsection{Exceptional pairs of quadrics}\label{sec:exceptional}
 At each real outer mark the restriction of $Q(x,\cdot)$ to the outer
@@ -1580,7 +1636,7 @@ and both equations vanish. Every tangent direction solves $Q=0$ and
 some have nonzero $B$ square in the original coordinates. Hence failure
 of \eqref{eq:special} forces $(Bx)^2=y^T\widetilde B y$ to vanish on
 this whole section, with $\widetilde B$ the rotated $B$. Testing $y'$
-and $-y'$ kills the cross block; testing imaginary multiples of all real
+and $-y'$ kills the cross block, and testing imaginary multiples of all real
 unit vectors of the required length makes the transverse block scalar.
 Undoing the affine substitution, the displacement axis is therefore a
 principal axis for both Euclidean ellipsoids. The plane through it and
@@ -1604,7 +1660,7 @@ primitive. For $0<\lambda<a_2$ there are two circles
 $h=\pm\sqrt{m^T A m-\lambda}$. The map preserves each by continuity
 from grazing. Preservation of area and $\lambda$ shows that on each it
 is a translation in normalized length with density $\dd\theta/|h|$.
-Its rotation modulo one is analytic in $\lambda$: integrate this
+Its rotation modulo one is analytic in $\lambda$. Integrate this
 density from a fixed angle to its image and divide by the total length.
 It tends to zero modulo one at grazing and is never zero inside, since
 a transverse reflection changes the oriented line. Thus irrational
@@ -1613,7 +1669,7 @@ has dense orbits, since the pigeonhole principle gives nonzero steps
 modulo one of arbitrarily small size among its multiples.
 
 The oriented inner tangent family has two disjoint circles, the upper
-and lower support graphs. The given power permutes them; doubling its
+and lower support graphs. The given power permutes them. Doubling its
 exponent if necessary preserves each. Take the upper graph. Strict
 nesting makes $\lambda>0$, and the two opposite minor-axis support
 offsets sum to the positive width, so at least one is nonzero and gives
@@ -1632,7 +1688,7 @@ inner body. Hence the period already proved restricts to that family.
 Lemma~\ref{lem:planar} excludes displaced centers, and forces a
 homothetic pair to be round by taking a plane through unequal axes if
 any. This completes the proof of confocality. All possible inner shapes
-are $A-\lambda I$, $0<\lambda<\lambda_{\min}(A)$; their bodies are
+are $A-\lambda I$, $0<\lambda<\lambda_{\min}(A)$. Their bodies are
 nested, not disjoint. There is at most one hole. Together with
 \sref{sec:systems} this proves \tref{thm:shell}.
 
@@ -1653,7 +1709,7 @@ and $C=|L|^2=C_k$ in \eqref{eq:chain}. For $k\ge2$ the differential
 rank of $L$ is $2k-3$. Indeed a nonzero simple bivector specifies a
 two-plane and a signed area, with $2(k-2)+1$ parameters (use graphs
 over a fixed plane). Local orthonormal frames and two vectors realizing
-the area give local sections. The bracket matrix has rank $2k-4$:
+the area give local sections. The bracket matrix has rank $2k-4$ since
 infinitesimal rotations move the plane arbitrarily while preserving
 area. The largest commuting rank among functions algebraic over the
 momenta is therefore $k-1$. In fact after quotienting the covector
@@ -1679,7 +1735,7 @@ on this regular set. Thus the polynomial is constant on fibers. Set the
 complementary position to zero and the complementary velocity along a
 fixed axis, averaging the two signs of $\sqrt{1-|v_h|^2}$. The result is
 an ordinary polynomial in the horizontal pair for $|v_h|<1$. It is
-invariant under determinant-one changes of the pair: for each fixed
+invariant under determinant-one changes of the pair. For each fixed
 change test on an open set with both velocities small, then extend the
 polynomial identity.
 
@@ -1689,12 +1745,12 @@ homogeneous part by the symmetric multilinear coefficient on copies of
 that row. For a multilinear invariant in $N$ rows, diagonal scaling
 forces $N=2m$ and bidegree $(m,m)$. The shear generator
 $D=\sum v_i\partial_{x_i}$ kills it. On multilinear polynomials this
-operator maps bidegree $(m,m)$ onto $(m-1,m+1)$: its adjoint is
+operator maps bidegree $(m,m)$ onto $(m-1,m+1)$ since its adjoint is
 injective on the target by $[D,D^*]=E_v-E_x$ as in \lref{lem:poly}.
 The kernel dimension is thus
 $\binom{2m}{m}-\binom{2m}{m-1}$. This counts noncrossing pairings of
-the ordered rows: record left and right endpoints as parentheses and
-pair by a stack; reflection of the prefix through the first excess
+the ordered rows. Record left and right endpoints as parentheses and
+pair by a stack. Reflection of the prefix through the first excess
 closing parenthesis counts the bad words. The products of determinants
 for these pairings have distinct leading monomials in row order with
 $x_i$ before $v_i$, since the left endpoints determine the pairing.
@@ -1702,24 +1758,24 @@ They form a basis of the kernel. Undo the polarization.
 
 For the rational assertion, over the algebraic closure of the generic
 momentum field the same fiber parametrization is an open sphere quadric
-with affine position fibers. It is irreducible: the sphere equation in
+with affine position fibers. It is irreducible because the sphere equation in
 $2+d-k\ge3$ variables is irreducible, and solving for the position on
 overlapping nonzero velocity charts gives affine coordinates. Thus the
 generic fiber remains irreducible after this scalar extension. A
 nontrivial finite separable subextension of its function field over
-$\C(L)$ is impossible: tensoring with the algebraic closure would split
+$\C(L)$ is impossible because tensoring with the algebraic closure would split
 the minimal polynomial into distinct linear factors and give nonzero
 zero divisors in a domain. This proves rational descent.
 \end{proof}
 
 \subsection{Detecting an extra polynomial}
 \begin{proposition}\label{prop:excess}
-On a smooth convex $\SO(k)$ table, $2\le k<d$, the following are
-equivalent:
+On a convex $C^2$ table invariant under $\SO(k)$, $2\le k<d$, the following are
+equivalent.
 \begin{enumerate}[label=\textup{(\alph*)}]
-\item every unit polynomial integral is a polynomial in $L$;
-\item the maximal commuting polynomial rank is $k-1$;
-\item every rotation-invariant polynomial integral for this block is
+\item Every unit polynomial integral is a polynomial in $L$.
+\item The maximal commuting polynomial rank is $k-1$.
+\item Every rotation-invariant polynomial integral for this block is
 algebraic over $\C(C)$.
 \end{enumerate}
 \end{proposition}
@@ -1744,7 +1800,7 @@ For velocity degree $m$ choose the representative of \lref{lem:poly}.
 Its common value on the circle, multiplied by $C^m$, is a polynomial
 $A(L)$. To see this regard $L=x_hv_h^T-v_hx_h^T$ as a skew matrix.
 At closest approach the arguments are $(Lv_h,z_0)$ and $(v_h,0)$ with
-$v_h$ unit in the plane. Average over the circle. Odd moments vanish;
+$v_h$ unit in the plane. Average over the circle. Odd moments vanish, and
 moments of degree $2j\le2m$ are polynomials of degree $j$ in the plane
 projection $-L^2/C$, by polarizing the average of $(b\cdot v_h)^{2j}$,
 a constant times the projected length to power $2j$.
@@ -1765,11 +1821,56 @@ For $k=d-1$ on any convex nonellipsoid, (b) follows from
 \tref{thm:main}. In particular the polynomial classification in this
 case requires no condition on the equatorial linearization.
 
+\begin{corollary}\label{cor:rational}
+On a convex $C^2$ nonellipsoid invariant under horizontal
+$\SO(d-1)$, the rational invariant field is $\C(L)$.
+All entries of any finite tuple preserved setwise are algebraic
+over this field.
+\end{corollary}
+\begin{proof}
+We give the short affine version of the numerator argument
+of~\cite{PWrat}. For a rational invariant take its sum and product
+with its velocity reversal. These are still invariant. Each is
+even, so substituting $v/|v|$ gives a rational function of arbitrary
+nonzero velocity (the length radical cancels). Write it in reduced
+form $P(x,v)/Q(x,v)$ over $\C$. Both polynomials are homogeneous
+in velocity of the same degree and are invariant under $x\mapsto x+tv$.
+Indeed by unique factorization scaling acts by a common character
+and translation by a common scalar polynomial in $t$ whose product
+with the scalar at $-t$ is one. We can omit constant fractions.
+
+On any patch with nonzero second form the two polynomials restrict
+to coprime nonzero polynomials in $v$ at a dense set of marks.
+Neither can vanish on whole pencils over an open patch by transport.
+For coprimality let $Z=\{P=Q=0\}\subset\C^{2d}$, of dimension at most
+$2d-2$. The locus of $x$ with fiber dimension at least $d-1$ is
+closed by projectivizing in $v$ (for positive common degree).
+If it contained an open patch, an irreducible hypersurface $Y$
+would contain a smaller smooth patch, and a component of $Z$ of
+dimension $2d-2$ would project densely into $Y$ by the fiber dimension
+theorem. Translation preserves each component since it acts in a
+connected family. Thus at a general $x\in Y$ a $(d-1)$-dimensional
+family of vectors $v$ has $x+\C v\subset Y$. They fill the tangent
+space densely and force the second form to vanish, a contradiction.
+
+On a coprime pencil reflection therefore acts on both polynomials
+by the same sign. On an open planar patch reflection in the affine
+hyperplane preserves the fraction on an open set of lines, hence
+identically, and unique factorization again gives a common sign.
+The two types of patches are dense together. Thus $P^2,Q^2$
+restrict to polynomial integrals at unit speed. By
+Proposition~\ref{prop:excess} both belong to $\C[L]$.
+The original rational invariant is consequently algebraic over
+$\C(L)$ and \lref{lem:minors} gives rationality there.
+For a finite preserved set use the rational coefficients of the
+monic equations of its distinct scalar values.
+\end{proof}
+
 \subsection{All intermediate ranks}
 Fix $1\le k<d$ and write $e_j$, $j>k$, for the complementary basis
 vectors. Start with the unit sphere. On disjoint small caps about
 $\pm e_j$ replace its radial function, on smaller caps, by that of the
-unit sphere centered at $a=\pm\epsilon e_j$ respectively:
+unit sphere centered at $a=\pm\epsilon e_j$ respectively, using
 \[
  r_a(\xi)=a\cdot\xi+\sqrt{1-|a|^2+(a\cdot\xi)^2}.
 \]
@@ -1799,7 +1900,7 @@ coefficient $F$, write $W=x-(x\cdot v)v$ and set
 Then $\{F,B_a\}=0$. In each central two-plane the map rotates a line
 of fixed impact radius $\sqrt{B_a}$ by a generically irrational angle.
 A rational function on a generic such circle invariant under this
-rotation is constant, even with poles: the orbit of a regular value
+rotation is constant, even with poles since the orbit of a regular value
 gives infinitely many zeros of the difference. By the angular momentum
 formula the Hamiltonian of $B_a$ rotates in just this plane about $a$.
 The bracket identity follows by density.
@@ -1807,10 +1908,10 @@ The bracket identity follows by density.
 Subtract the identities for opposite centers, and add them after
 removing the zero-center term. This gives zero brackets with each
 complementary $W_j,v_j^2$, hence with $v_j$. The $2(d-k)$ differentials
-of these complementary $W_j,v_j$ are independent for $v_h\ne0$: the
+of these complementary $W_j,v_j$ are independent for $v_h\ne0$. Indeed the
 mixed bracket block is up to sign $I-v_f v_f^T$, where $v_f$ is the
 complementary velocity, and the velocities commute. For $k\ge2$ add
-$B_0$; its differential is independent by varying $W_h$ perpendicular
+$B_0$. Its differential is independent by varying $W_h$ perpendicular
 to $v_h$ at a generic point. All these Hamiltonian vectors annihilate
 the momenta by rotation symmetry. The count
 \[
@@ -1821,6 +1922,84 @@ For $k=1$ the first $2(d-1)$ already span everything. Thus all such
 coefficients and hence the algebraic integrals themselves are algebraic
 over $\C(L)$, constant for $k=1$. Lemma~\ref{lem:minors} and the
 block rank count prove exact maximal rank $k-1$ in all three classes.
+
+\subsection{Analytic examples from a single reflection}\label{sec:exp}
+The preceding examples use exact round patches. A different
+construction gives real analytic examples and needs only one
+collision. Write $x=(y,z)\in\R^k\times\R^q$, $q=d-k\ge1$, and put
+\begin{equation}\label{eq:analytic}
+ \begin{split}
+ f(z)&=\sum_{j=1}^q e^{z_j}+e^{\sqrt2 z_1},\\
+ \Omega_\epsilon&=\{\,|y|^2+|z|^2+\epsilon f(z)<1\,\},
+                       \qquad 0<\epsilon<1/(q+1).
+ \end{split}
+\end{equation}
+The function defining the sublevel has Hessian at least $2I$ and
+the origin lies inside. Hence the boundary is compact, regular,
+analytic and positively curved. We show that every scalar irreducible
+algebraic function with the one-collision common-value property is
+algebraic over $\C(L)$, interpreted as $\C$ when $k=1$.
+
+The point and an unnormalized normal are
+$(y,z)$ and $(y,b)$, where $b=z+\epsilon\nabla f(z)/2$.
+The triples $(y,z,b)$ so obtained are Zariski dense in the full
+affine space of these variables. First, the graph of $(f,\nabla f)$
+is Zariski dense. The function $f$ and its partials are an invertible linear recombination
+of the $q+1$ exponentials, and distinct monomials in those exponentials
+have distinct exponent vectors. A polynomial relation would give
+a sum of exponentials with polynomial coefficients on a generic
+real line, with distinct real rates. Divide by the fastest exponential
+and let the line parameter tend to infinity to exclude this.
+The argument works on any real open set by analyticity.
+Finally divide a proposed relation in $(y,z,b)$ by
+$y_1^2+\sum_{i>1}y_i^2+|z|^2+\epsilon f-1$, treating $f$ as a
+variable. Both signs of $y_1$ occur over an open set of the remaining
+variables $y_2,\ldots,y_k,z$. The linear remainder vanishes by the
+density just proved, since $b$ is free together with $z,f$.
+Divisibility is impossible for a nonzero polynomial independent of
+$f$. In particular the mirror lies on no quadric.
+
+Use the single test $F$ in \eqref{eq:norm}, taking $R$ to be its
+minimal polynomial with denominators cleared. At ordinary inputs
+and outputs away from these denominators the identity is equivalent
+to a match of two scalar branches. For unit incoming velocity $v$
+at each actual mark it
+extends from an open half-sphere to the whole velocity sphere after
+clearing, first at generic marks and then by continuity. The density
+of the triples makes the cleared identity valid for arbitrary $b$.
+Thus at generic $x,v$ we may compare $v$ to \emph{any} generic unit
+velocity $v'$ with $y\wedge v'_h=y\wedge v_h$. In fact
+$v_h-v'_h$ is a multiple of $y$, generically nonzero, and the normal
+can then be chosen proportional to $v-v'$. Reflection in this
+normal takes $v$ to $v'$.
+
+On an open box of such triples $(x,v,v')$ a fixed pair of branches
+agrees, by the finite closed cover argument. Varying $v'$ alone
+shows that the outgoing differential kills every vertical variation
+$\delta v'$ with $\delta v'_h$ parallel to $y$. Projection of the
+triples onto outgoing frames is a submersion at generic triples.
+Indeed the component of $v_h$ orthogonal to $y$ is prescribed, leaving
+a smoothly varying $q$-sphere of choices for $v$. Thus we have an
+open set of outgoing frames. Rename the outgoing velocity $v$.
+The same outgoing germ applies at $x+sv$ for all small $s$ since
+it is a germ on line space. The variations there give vectors $(-s u,u)$ in transverse position and direction, where
+\[
+                   u\perp v,\qquad u_h\in\R(y+s v_h).
+\]
+For $k=1$ these span the entire line tangent space. For $k\ge2$
+take $v_f\ne0$ in the complementary block and choose $e\cdot v_f=1$.
+The constant choices $u=(0,w)$ with $w\perp v_f$ give $2(q-1)$
+dimensions. Take also
+\[
+       u=(y+s v_h,-((y+s v_h)\cdot v_h)e).
+\]
+The three coefficients in $s$ of $(-su,u)$ are independent modulo
+the preceding vectors, as their horizontal blocks show for independent
+$y,v_h$. These $2q+1$ dimensions exhaust $\ker\dd L$ by the rank
+count in \sref{sec:partial}. Hence $F$ is algebraic over $\C(L)$
+by the differential criterion, first on this branch and thus in
+its field. For a preserved union use the rational scalar coefficients
+as before. The rotation chains give exactly the claimed ranks.
 
 \subsection{The singular quartic}
 Put $q=|x|^2$, $z=x_d$. The defining polynomial of \eqref{eq:quartic}
@@ -1833,14 +2012,14 @@ sublevel. For irreducibility over $\C$ put $a=x_1+ix_2$, $b=x_1-ix_2$.
 As a quadratic in $a$ it would require $2-z^2$ to be a square in the
 rational field of the other variables, impossible at its simple zeros.
 The coefficients are primitive since the constant coefficient is not
-divisible by $b$. No quadric contains a real open boundary patch:
+divisible by $b$. No quadric contains a real open boundary patch since
 taking a resultant in a transverse variable would give a common factor.
 The homogenization is
 \[
                  (q+w^2)^2+z^2 w^2-2w^4.
 \]
 It is not divisible by $w$, so affine irreducibility gives projective
-irreducibility. All first derivatives vanish at $w=q=0$: the reduced
+irreducibility. All first derivatives vanish at $w=q=0$. The reduced
 hypersurface itself is singular there. The horizontal rotation
 block has $k=d-1$, so Proposition~\ref{prop:excess} gives the complete
 polynomial algebra and \eqref{eq:chain} gives commuting rank $d-2$.
@@ -1848,9 +2027,16 @@ In particular, adjoining energy off the unit reduction would give
 $d-1$ independent commuting functions on a nonellipsoid.
 
 \subsection{Poles and algebraic branches at the equator}
-We prove the stronger field assertion of \tref{thm:partial}. Work first
-with a scalar algebraic function $F$ whose conjugate values have the
-common-value property at every generic finite iterate. We shall prove
+It remains to treat a determination whose other conjugates need
+not be preserved. Work on any convex $C^2$ nonellipsoid of revolution
+as in \tref{thm:partial}. Translate the selected equator to height
+zero. Write the meridian locally as radius
+$R-\gamma z^2/2+o(z^2)$, with $\gamma\ge0$ and $R\gamma\ne1$.
+For the quartic $R^2=\sqrt2-1$ and implicit differentiation gives
+$R\gamma=1+1/(2\sqrt2)$.
+
+Let $F$ be a scalar algebraic function whose conjugate values have
+the common-value property at every generic finite iterate. We shall prove
 \begin{equation}\label{eq:commC}
                             \{C,F\}=0.
 \end{equation}
@@ -1864,8 +2050,7 @@ remaining coordinates. Indeed horizontal speed is $\sqrt{1-u^2}$ and
 the signed impact radius is $\ell/\sqrt{1-u^2}$. At fixed $V,\ell$ the
 Hamiltonian of $C$ is $\pm2\ell\partial_\theta$.
 
-At the equator $R^2=\sqrt2-1$; implicit differentiation of the meridian
-radius gives curvature $\gamma$ with $R\gamma=1+1/(2\sqrt2)$. Put
+Put
 $h=\sqrt{R^2-\ell^2}$ and $\alpha=2\arccos(\ell/R)$. To first order
 in $(z,u)$, the collision height is $z+hu$, the normal's axial component
 is $\gamma(z+hu)$, and the zeroth-order radial velocity is $h/R$.
@@ -1875,8 +2060,8 @@ normal linearization $T$ is
 \begin{equation}\label{eq:waist}
       u'=u-\frac{2h\gamma}{R}(z+hu),\qquad z'=z+h(u+u').
 \end{equation}
-It has determinant one and trace $2-4h^2\gamma/R$. Near $\ell=R$ its
-distinct eigenvalues are $e^{\pm i\beta}$ with
+It has determinant one and trace $2-4h^2\gamma/R$. If $\gamma>0$, near
+$\ell=R$ its distinct eigenvalues are $e^{\pm i\beta}$ with
 \[
               \sin(\beta/2)=\sqrt{\gamma R}\sin(\alpha/2).
 \]
@@ -1886,31 +2071,34 @@ $\alpha,\beta,2\pi$. An identity on a subinterval would extend to zero
 angles and force $\beta=c\alpha$. The linear and cubic terms of the sine
 equation give $c=\sqrt{\gamma R}$ and $c^3=c$, impossible. Each putative
 relation therefore has only a discrete zero set in this interval.
+If $\gamma=0$, choose just $\alpha/(2\pi)$ irrational. In that
+case $T$ is a shear.
 
 Suppose $G=\{C,F\}$ is nonzero. First work on the full open domain of
 lines crossing the table, before restricting to a slice or to the
-equator. For each fixed $N$ the billiard iterate $B^N$ is an analytic
-diffeomorphism there by strict convexity and transversality. On a box
-of simple sheets at both ends, some pair of branches of $F$ agrees
-identically after pullback: finitely many closed equality sets cover
-the box by density, and a proper analytic zero set has empty interior.
-Differentiate that equality along the flow of $C$, which commutes with
-$B^N$. This gives a common value for $G$ on each such box.
+equator. For each fixed $N$ the billiard iterate $B^N$ is a $C^1$
+diffeomorphism there because the two endpoints of an interior chord are
+transverse, also at flat marks. On a box of simple sheets at both
+ends, finitely many closed sets of matching pairs cover the box
+by density. The union of their interiors is dense. On each such
+interior differentiate the matching identity along the flow of
+$C$, which commutes with $B^N$ by symplecticity and conservation.
+Thus $G$ has a common value on a dense subset.
 For a cleared scalar equation $R_G$ of $G$, form as in \eqref{eq:norm}
 \[
          \prod_\sigma R_G\big(B^N L_0,G^\sigma(L_0)\big)=0 .
 \]
 Clear the norm denominators in the two line variables. The resulting
-identity is analytic on the full domain and holds there by continuity
+identity holds on the full domain by continuity
 from the ordinary boxes. In particular it holds near the invariant
 equator for this $N$, regardless of poles or ramification there.
 
 Now choose a single slice $V,\ell$ with the stated nonresonance. Avoid
-identical vanishing on it of only finitely many rational functions:
+identical vanishing on it of only finitely many rational functions, namely
 the denominators, leading coefficients and discriminants needed for the
 fixed equations of $F,G$, and the field norms of the nonzero algebraic
 elements used in forming them, in particular $G$. Such exclusions leave
-an open dense parameter set: nonvanishing somewhere on a slice persists
+an open dense parameter set since nonvanishing somewhere on a slice persists
 nearby, and the slices over any parameter box sweep an open line set.
 This choice does not have to work for every element of a function field.
 Each $B^N$ preserves the slice and is locally invertible there, so the
@@ -1919,11 +2107,11 @@ For each $N$ restrict the cleared identity to this slice and only then
 write $w=e^{i\theta}$ and dilate $(z,u)=tZ$.
 In these algebraic coordinates every incoming branch of $G$ has a
 nonzero Laurent--Puiseux initial $a(w,Z)$ by \sref{sec:rank}. It is
-nonconstant in $w$ at generic $Z$: it is $\pm2\ell iw\partial_w$ of
+nonconstant in $w$ at generic $Z$. Indeed it is $\pm2\ell iw\partial_w$ of
 the corresponding coefficient of $F$. Each such coefficient is algebraic
 in $(w,Z)$ by successive subtraction of earlier terms in finite
 algebraic extensions. An identity $w\partial_w f=\mathrm{const}\ne0$
-would give an additive logarithm: repeated continuation on a loop of
+would give an additive logarithm. Repeated continuation on a loop of
 winding one about zero avoiding the finite branch set gives infinitely
 many values, impossible for an algebraic function.
 
@@ -1931,36 +2119,48 @@ For this initial of order $v_0$, take the first nonzero coefficient of
 a cleared output equation of $G$ at $(w',tZ',t^{v_0}Y)$. Call it
 $H(w',Z',Y)$. It is Laurent polynomial in $w'$ and polynomial in $Z',Y$,
 by the analytic horizontal speed root. At $Z'=Z$, $Y=a(w,Z)$ it is not
-identically zero in $w'$: a nonzero coefficient would otherwise make
+identically zero in $w'$ because a nonzero coefficient would otherwise make
 $a$ algebraic over the field independent of $w$. Multiply the resulting
 tests over all incoming branches. As in \eqref{eq:norm}, the
-common-value identity, expanded for each fixed $N$, forces the product
-to vanish at
+common-value identity forces the product to vanish at
 \[
                     (w',Z')=(e^{iN\alpha}w,T^NZ),\qquad N\ge1.
 \]
-No uniform neighborhood for these iterates is required. In an eigenbasis
+Indeed for fixed $N$ the scaled output differs from this pair by
+$o(1)$ as $t\downarrow0$. Divide each factor by its own leading
+power before taking the limit. This uses only first derivatives of
+$B^N$ and gives an identity of the analytic incoming coefficients
+by uniqueness from real parameters. No uniform neighborhood of the
+iterates is required.
+
+For $\gamma>0$, in an eigenbasis
 of $T$, this is evaluation at the multipliers
 $(e^{iN\alpha},e^{iN\beta})$ in a two-dimensional torus. Distinct
 Laurent monomials give distinct geometric progressions, linearly
 independent by the Vandermonde determinant. Thus the product vanishes
 identically in both multipliers. Setting the second equal to one and
-varying the first contradicts the nonvanishing at $Z'=Z$. This proves
-\eqref{eq:commC}.
+varying the first contradicts the nonvanishing at $Z'=Z$.
+For $\gamma=0$ write $T^N=I+N(T-I)$. The product now gives a sum
+of distinct exponentials $e^{imN\alpha}$ times polynomials in $N$.
+These are independent over constant coefficients after grouping by
+frequency. The shift minus one frequency kills its polynomial term
+after enough applications and preserves the degree of every other
+term. Thus each polynomial vanishes. Setting the shear parameter to
+zero gives the same contradiction. This proves \eqref{eq:commC}.
 
 If $F$ added an independent entry to $L$, the resulting rank would be
 $2d-4$. Its bracket radical contains the nonzero differential of $C$
-by \eqref{eq:commC}; the even bracket rank would be at most $2d-6$,
+by \eqref{eq:commC}, so the even bracket rank would be at most $2d-6$,
 contrary to \eqref{eq:rank}. The common-value argument applies jointly
 since $L$ is single valued and conserved. Therefore $F$ is algebraic
-over $\C(L)$. For a setwise preserved finite union apply the result
-first to its rational scalar equation coefficients. Rational descent
-is \lref{lem:minors}. This finishes \tref{thm:partial}; it does not
-assert generation by rotations for arbitrary partially integrable tables.
+over $\C(L)$. Together with
+Corollary~\ref{cor:rational} this proves \tref{thm:partial}.
+When $R\gamma=1$ the two angles coincide and the multiplier argument
+does not separate them.
 
 \section{Convex projective charts of space forms}\label{sec:curved}
 
-We use curvature $\kappa=1$ or $-1$; a constant metric rescaling gives
+We use curvature $\kappa=1$ or $-1$. A constant metric rescaling gives
 the other nonzero curvatures. In dimension $d+1$ write $\ang{\cdot}{\cdot}$
 for the form of matrix $\operatorname{diag}(I_d,\kappa)$. The model has
 $\ang X X=\kappa$ with the positive last-coordinate choice in the chart.
@@ -1973,7 +2173,7 @@ Use
 These formulas follow by differentiation and multiplication. A unit
 geodesic has ambient acceleration $-\kappa X$ by normality and the norm
 identity. Thus geodesics project to straight lines. The constant unit
-geodesic bivector $X\wedge\dot X$ determines the oriented geodesic:
+geodesic bivector $X\wedge\dot X$ determines the oriented geodesic because
 its plane cuts out the geodesic and the bivector fixes the direction.
 We use polynomial, rational or finite algebraic functions of these
 bivectors, or smooth integrals algebraic in velocity as before. The
@@ -1991,7 +2191,7 @@ The second form of a graph is proportional to its Hessian. Indeed the
 connection term on a velocity is parallel to it, since unparametrized
 geodesics are straight, and hence has zero conormal component for
 tangent vectors. On an open umbilic patch the ambient unit normal $N$
-within the space form satisfies $\dd N=\mu\,\dd X$: its derivative is
+within the space form satisfies $\dd N=\mu\,\dd X$. Its derivative is
 orthogonal to $X,N$. Mixed derivatives again make $\mu$ constant. If
 elliptic, $N-\mu X$ is constant and its pairing with $X$ is the nonzero
 constant $-\kappa\mu$. Squaring this affine-chart equation gives a
@@ -2014,7 +2214,7 @@ necessarily of unit metric length. The conserved normalization is
  \Lambda^2=\sigma^2 V^T g V
     =(1+\kappa p^2)V^2-\kappa(p\cdot V)^2.
 \]
-The terms involving $s$ cancel under $p\mapsto p+sV$; at fixed $p$,
+The terms involving $s$ cancel under $p\mapsto p+sV$. At fixed $p$,
 \eqref{eq:greflect} preserves $V^TgV$. Thus $\Lambda^2$, not generally
 $V^TgV$ alone, is constant through flights and reflections before
 direction rescaling. Differentiating $X$ in \eqref{eq:metric} gives
@@ -2060,7 +2260,7 @@ strictly in the unit chart ball. On the upper unit hyperboloid it tends
 to positive infinity at infinity by compactness of the normalized null
 directions. Its negative minimum supplies a timelike eigenvector by
 constrained differentiation. The orthogonal complement is positive
-for both forms by signature; diagonalize there. Positivity on null
+for both forms by signature. Diagonalize there. Positivity on null
 vectors gives $a_i<1$ in this case. In particular the last eigenvalue
 $-\kappa$ of $C^{-1}$ is distinct from all $a_i$.
 
@@ -2075,7 +2275,7 @@ shows that it is an eigenvector of the quadratic form in $V$ in
 \eqref{eq:curvedint}, with eigenvalue $-\ang X{U_tX}/t$ for $t\ne0$.
 Hence all reflections preserve $F_t$. The ambient bracket calculation
 of \sref{sec:systems} holds with ambient pairings and $1-a_t$ replaced
-by $-a_t$: the same antisymmetrized expression vanishes. These brackets
+by $-a_t$ because the same antisymmetrized expression vanishes. These brackets
 restrict to the unit tangent constraints. Indeed the determinant is
 invariant under adding a multiple of either vector to the other and
 under reciprocal scalings. These are the Hamiltonian flows of the three
@@ -2100,88 +2300,239 @@ $X_{d+1}$ by the norm equation. The tangency constraint holds, the
 prefix sums are again triangular in the position squares, and the
 residues vary smoothly in these squares. This gives rank $d-1$.
 
-\subsection{The support pencil in ambient coordinates}\label{sec:ambient}
-Let the convex mirror now be $C^2$, with $K$ compact convex strictly
-inside in the chart. Write $E=T_X S$, $N$ for the outward unit normal
-in the space form and $A=\dd N|_E$. For a point $Y$ over $K$ put
+\subsection{Sight cones in a space form}\label{sec:ambient}
+
+Let $S$ be the boundary of a convex body in the chart and suppose
+the support test holds on a dense set of marks. Write $N$ for a
+chosen outward supporting unit normal in the space form at $X$ and
+$E=\{X,N\}^\perp$. For a point $Y$ over $K$ put
 \begin{equation}\label{eq:ambdepth}
  t=-\ang N Y>0,\qquad Y=cX+t(w-N),\qquad
  c=\kappa\ang X Y,\quad w\in E.
 \end{equation}
-Chart separation gives the sign and a uniform positive depth bound.
-Perspective is the quotient of affine functions with positive denominator
-and the segment points along $w-N$ at $X$ (spherical distances in the
-chart are below $\pi$). Thus the proof of \eqref{eq:sym} applies, also
-by continuity from a dense set of marks. For $a\in E$ parallel to first
-order in the mirror along $u\in E$, the ambient derivative is
-$-N\ang a{Au}-\kappa X\ang a u$. Differentiating $\ang a Y/t$ at a
-fixed maximizer gives
+Chart separation gives the sign and a uniform positive depth bound
+by compactness. Perspective is a quotient of affine functions with
+positive denominator and the segment points along $w-N$ at $X$
+(spherical distances in the chart are below $\pi$). Thus
+\eqref{eq:sym} holds at the tested marks and passes to limits of
+their normals.
+
+In fact these limits specify a unique continuous supporting normal
+on $S$. In the positive tangent space $X^\perp$ consider the solid
+cone of rays to $K$, truncated by the metric unit ball. Any limiting
+normal must point opposite its relative centroid, by symmetry and
+strict separation. This argument uses the cone \emph{at the limit}
+and requires no continuity of volume when the span drops dimension.
+Compactness and uniqueness give continuity. Passing to chart
+conormals now gives a $C^1$ boundary by the supporting inequalities
+of \sref{sec:support}.
+
+Write $H=\operatorname{aff}K$ in the chart. On $S$ if $\dim H=d$,
+and on $S\setminus H$ otherwise, the boundary is locally $C^{1,1}$.
+Indeed in local orthonormal frames the truncated cone is parametrized
+by the metric unit directions to $Y$ times $[0,1]$. These directions
+are smooth in $(X,Y)$ on separated compact sets. The spans are the
+images under the chart differential of the Euclidean sight spans,
+so admit smooth local frames on this working set. The inball and
+first-moment estimates of \sref{sec:support} apply unchanged.
+
+At a differentiability point of $N$ the operator $A=\dd N|_E$ maps
+$E$ into itself and is symmetric positive semidefinite. This follows
+from the chart graph Hessian as for \eqref{eq:greflect}. Parallel
+transport to first order in the mirror along $u\in E$ gives the
+ambient derivative $-N\ang a{Au}-\kappa X\ang a u$ for $a\in E$.
+Differentiating $\ang a Y/t$ at a fixed maximizer gives
 \begin{equation}\label{eq:ambder}
-                 \ang{a+hw}{Au}-(c/t)\ang a u.
+                 \ang{a+hw}{Au}-(c/t)\ang a u .
 \end{equation}
-On the sphere $c$ can have either sign. In particular the zero-eigenvalue
-argument following \eqref{eq:depth} is unavailable. Work instead on a
-connected elliptic component $U$, nonempty for some choice by a
-containing chart ball. For $a\perp u$ the last term disappears, so
-\eqref{eq:faces}--\eqref{eq:perspell} hold on $U$.
+On the sphere $c$ can have either sign. The Euclidean argument
+excluding a flat direction by comparing depths therefore fails.
+The following weaker alternative suffices.
 
-In full dimension, supporting planes through $X$ with ambient covectors
-$p=a+sN\in X^\perp$ satisfy $s^2=\ang a{G_X a}$, $G_X>0$.
-Ambient covectors and homogeneous chart covectors differ by an invertible
-linear change. Lemma~\ref{lem:glue}, using only references in $U$,
-therefore gives one self-adjoint operator $D$ whose form $\ang p{Dp}$
-has that null cone on $X^\perp$ for each $X\in U$. Choose the sign so
-$\ang N{DN}<0$, nonzero of constant sign there. We do not yet know
-that $D$ is invertible.
+\begin{lemma}\label{lem:dich}
+At every such point either $A=0$, or $A>0$ and the perspective is
+an ellipsoid, possibly degenerate.
+\end{lemma}
+\begin{proof}
+For $u\perp a$ the depth term disappears. As in \eqref{eq:faces}
+the right derivative of $|a|^2+h(a)^2$ in the direction $Au$ is
+nonnegative. If $0<\rank A<n$, take $a$ outside $\operatorname{im}A$.
+Every $b\in\operatorname{im}A$ is $Au$ with $u\perp a$, by adjusting
+a preimage in the kernel. This remains true along $a+\R b$.
+Both directions of this line give nonnegative right derivatives,
+so the function is constant there. This contradicts the term
+$|a|^2$ for $b\ne0$. For positive definite $A$ the connected-level
+argument giving \eqref{eq:perspell} applies.
+\end{proof}
 
-In proper affine dimension use a mark of $U$ outside the span, possible
-since no elliptic patch is planar. The one-view argument of
-\sref{sec:glue} makes $K$ a chart ellipsoid in its span. Its actual
-dual support equation supplies $D$: for chart center $b$, shape $F\ge0$
-and plane $l\cdot y+r=0$, take
+The set of points with $A>0$ has positive measure. Otherwise $N$ is
+constant on each connected component of the working set, by local
+Lipschitz regularity and integration on coordinate lines. The working
+set is dense and connected or consists of two pieces with intersecting
+closures, by radial projection as in \sref{sec:support}. Continuity
+would give a single supporting hyperplane for the entire boundary.
+
+\subsection{The support pencil and flat pieces}\label{sec:flat}
+
+For a self-adjoint ambient operator $D$, use $\ang p{Dp}$ as a
+quadratic form on hyperplane normals, identifying vectors and
+covectors by the ambient pairing. A chart ellipsoid of center $b$
+and shape $F\ge0$ has dual support equation
 \begin{equation}\label{eq:dual}
-                   l^T F l-(l\cdot b+r)^2.
+                    l^T F l-(l\cdot b+r)^2=0
 \end{equation}
-This is negative on every strictly separating plane. It also describes
-the full-dimensional body once recovered.
+in the coordinates of a plane $l\cdot y+r=0$. Its form is negative
+on strictly separating planes. The following argument recovers the
+outer equation even when the inner form is known only through
+sections on a measurable set of marks.
 
-The null cone on $X^\perp$ is reflection invariant. Completing the
-square in $s$ using the negative normal coefficient gives either one
-negative square and a positive semidefinite remainder, or a negative
-square alone: for every $a$ there are real support roots. The sphere
-test with radical in \sref{sec:support} and evaluation at $N$ give
-invariance of the form itself. In the rank-one case its kernel and
-its value on $N$ give the same conclusion. Vanishing of the cross
-terms with $E$ gives
+At any mark where the restriction of $\ang p{Dp}$ to $X^\perp$
+describes the support planes through $X$, with $\ang N{DN}<0$,
+one has
 \begin{equation}\label{eq:ambnormal}
-       DN=\alpha N+\beta X,\qquad \alpha=\ang N{DN}<0.
+       DN=\alpha N+\beta X,\qquad \alpha=\ang N{DN}<0 .
 \end{equation}
-Differentiate to get $\dd\alpha=2\ang{\dd N}{DN}=0$. If $\beta$ is
-nonzero somewhere, the image of $D-\alpha I$ contains an open elliptic
-patch of $X$'s, which spans the ambient space. Otherwise its kernel
-contains $N$ and all its derivatives, hence every $X^\perp$ on $U$ by
-ellipticity. This would imply $D=\alpha I$, impossible since the
-restriction has a nonempty projective real null cone in the positive
-space $X^\perp$. Thus $D-\alpha I$ is invertible. Equation
-\eqref{eq:ambnormal} and $\ang X N=0$ give
-\begin{equation}\label{eq:ambientpencil}
-                     \ang X{(D-\alpha I)^{-1}X}=0.
-\end{equation}
-This nonsingular projective quadric has nonsingular second form at
-limits by the cone argument in \lref{lem:flex}. Hence $U$ is also
-closed in the connected mirror and equals it.
+Indeed for $p=a+sN$ the two support roots are $h(a)$ and $-h(-a)$.
+They are opposite, so the mixed term vanishes. If the roots
+coincide, the quadratic in $s$ has only one distinct real zero
+and the same conclusion holds. Conversely, for the actual form
+\eqref{eq:dual}, \eqref{eq:ambnormal} gives the support symmetry.
 
-In full dimension the rest of \sref{sec:glue} now recovers $K$ from
-all marks. Its actual dual form agrees up to positive scale with $D$
-by uniqueness. In particular if the inner equation is $\ang Y{C_0Y}=0$
-with interior negative, one can take $D=C_0^{-1}$, since the normal
-is proportional to $C_0Y$. Equation~\eqref{eq:ambientpencil}, with
-$D$ given by the dual support form up to positive scale and $\alpha<0$,
-is the asserted projective confocal pencil, also for a degenerate inner
-body. Conversely for such a nested pair the normal is proportional to
-$(D-\alpha I)^{-1}X$, giving \eqref{eq:ambnormal}. The two support
-roots are symmetric just as after \eqref{eq:pencil}, proving the
-support property.
+Suppose on a connected open part of the working set one fixed $D$
+has this property at almost every point with $A>0$, a set of positive
+measure there. The locally Lipschitz function $\alpha=\ang N{DN}$
+is constant. Its differential $2\ang{\dd N}{DN}$ vanishes at these
+points and also wherever $A=0$. We claim that $D-\alpha I$ is
+invertible. Otherwise, wherever $\beta\ne0$ in \eqref{eq:ambnormal},
+$X$ lies in a fixed proper linear space. This cannot happen on a
+positive-measure subset with $A>0$. At a density point the space
+would contain $X$ and its tangent space by differentiation, hence
+be exactly their span. The corresponding tangent hyperplane has
+isolated contact by the definite quadratic term of the chart graph.
+Here and below, a differentiable identity valid on a set of density
+one can be differentiated at that point, by approaching in cones
+about each direction. If instead $\beta=0$ almost everywhere on
+the indicated set, differentiate $(D-\alpha I)N=0$ at such a density
+point. Its kernel contains $N$ and $A(E)=E$, hence all of $X^\perp$.
+The negative definite restriction would admit no nonzero null covector. This proves the claim.
+
+It follows that at all the marks in question
+\begin{equation}\label{eq:ambientpencil}
+ \ang X{(D-\alpha I)^{-1}X}=0,\qquad
+                N\ \text{is parallel to }(D-\alpha I)^{-1}X .
+\end{equation}
+If $\dim H<d$, take one positive definite mark in the working set.
+The one-view argument of \sref{sec:glue} already gives a chart
+ellipsoid in $H$, including the point case. Use its actual form
+\eqref{eq:dual} at \emph{every} mark. Constancy of $\alpha$ on the
+working components and continuity across $H$ give one parameter.
+Invertibility follows on a component with a positive-measure set
+of definite points, so \eqref{eq:ambientpencil} holds everywhere.
+
+Now suppose $K$ is full dimensional. At each mark with $A>0$ the
+view is an ellipsoid with interior. Its support equation on $X^\perp$
+is $s^2=\ang a{G_Xa}$ with $G_X>0$. An ambient normal $p$ represents
+the affine plane with coefficients $(l,r)=(p_{\rm spatial},\kappa p_{d+1})$
+in \eqref{eq:dual}. Thus $X^\perp$ is precisely the projective
+section of planes through the chart mark. Translating the affine
+origin into $\operatorname{int}K$ preserves the pair and triple
+incidences used in \lref{lem:glue}.
+
+We first obtain a fixed $D$ locally. Choose a density point $X_0$ of the definite marks which
+is itself definite. Use three reference marks as in \lref{lem:glue},
+chosen among the definite marks. In a tangent chart take three small
+simultaneously scaled balls about the reference vectors, with radii
+a small fixed fraction of the scale. Density gives a definite mark
+in each ball, and all the noncollinearity and separation conditions
+persist. The proof of \lref{lem:glue} with these three references
+extends the section equations to one form agreeing at \emph{all}
+definite marks near $X_0$. No sections at other marks are used.
+Choose the negative normal sign at $X_0$ and shrink by continuity.
+The preceding argument gives \eqref{eq:ambientpencil} at those
+definite marks, with one constant $\alpha$.
+
+\begin{lemma}\label{lem:flat}
+In a neighborhood of $X_0$ the whole mirror lies on this quadric.
+\end{lemma}
+\begin{proof}
+Normalize $(D-\alpha I)^{-1}X$ to positive unit square with the
+sign giving $N$ at $X_0$. This defines a smooth ambient function
+$N_*(X)$ locally. It agrees with $N$ at the definite marks nearby.
+At $X_0$ its derivative along $S$ is that of $N$, by density, so
+has rank $n$. Choose a linear projection $P$ to $\R^n$ such that
+$y=PN_*(X)$ gives $C^1$ coordinates on $S$ there. In a small box
+the Lipschitz map $y\mapsto PN(X(y))$ has derivative either $I$
+or $0$ almost everywhere. Indeed it agrees with $y$ at the definite
+marks, hence has derivative $I$ at almost every such mark by the
+density theorem. The other derivative is zero by \lref{lem:dich}.
+
+Each component depends only on its own coordinate by integration
+along lines and continuity. Its one-variable derivative agrees
+almost everywhere on the box with that of any other component.
+Since $n\ge2$, Fubini's theorem makes the common derivative constant.
+It is one on a set of positive measure, hence one almost everywhere.
+The definite marks are therefore dense and the equation extends to
+the whole box.
+\end{proof}
+
+To see that the equation propagates, let $U$ be the connected open
+patch so obtained, extended maximally with the same quadric and section
+identities. The latter hold on the first box by density and
+continuity of the views. Its second form is everywhere definite by the nonsingular cone
+argument of \lref{lem:flex}. If $U$ has a boundary in $S$, choose
+a coordinate ball inside $U$ touching that boundary at $X_1$, by
+taking the distance from a nearby interior point to the complement
+in a chart. Take three references inside this ball approaching
+$X_1$ in three fixed inward directions, with the four limiting
+scaled points in general position in a two-plane. As before they
+give the section equation at all definite marks near $X_1$.
+The form is the same $D$ up to scale by uniqueness from the
+three reference restrictions.
+The sign at $X_1$ follows from $\ang N{DN}=\alpha<0$ by continuity,
+and the constant is unchanged by overlap. The rank of $\dd N_*$
+along $S$ at $X_1$ is still $n$, since the tangent plane agrees
+with that of the nonsingular quadric there. The box argument of
+\lref{lem:flat} applies with this rank and the positive measure of
+the ball on the known side. Thus the definite marks are dense in
+the new box. Both identities extend by continuity, contradicting
+maximality. This proves \eqref{eq:ambientpencil} on $S$.
+
+The global dual-section argument of \sref{sec:glue} now recovers
+the full-dimensional $K$. Its actual form \eqref{eq:dual} equals
+the reconstructed form up to positive scale. In all cases the
+mirror is the entire compact quadric boundary by local openness
+and compactness. If the inner equation is $\ang Y{C_0Y}=0$ with
+interior negative, one may take $D=C_0^{-1}$ by projective duality.
+Equation~\eqref{eq:ambientpencil} for the actual dual form and
+$\alpha<0$ specifies the confocal pencil, also for a degenerate
+inner body. Conversely for such a nested pair the normal is
+proportional to $(D-\alpha I)^{-1}X$, giving \eqref{eq:ambnormal}
+and hence the support condition.
+
+\begin{corollary}\label{cor:commute}
+Let $K\subset\operatorname{int} B$ be compact convex bodies with
+interior in any of the three charts. On oriented geodesics use the
+last-hit reflection $T$ at regular transverse exits, acting as the
+identity on lines missing the body. Suppose the lines on which both
+compositions are defined and $T_K T_B=T_B T_K$ are dense among
+all lines meeting $\operatorname{int}K$.
+Then the bodies are chart ellipsoids confocal in the metric of
+the corresponding space form.
+\end{corollary}
+\begin{proof}
+We adapt Glutsyuk's fixed-set argument~\cite[Proposition~3.1]{Glutsyuk20}.
+The outer map is injective on its transverse domain since the first
+hit of the outgoing line recovers the reflection point and hence
+the incoming direction. If $T_B L$ missed $K$ at a tested line,
+commutation would give $T_B T_K L=T_B L$, although $T_K L\ne L$.
+Both inputs cut the outer interior, which is a contradiction.
+Now orient any support line of $K$ through a regular outer mark
+towards that exit. Approximate it by tested lines. The exit is
+transverse, and the approximating normals converge to the unique
+normal there by the supporting inequalities. The limiting reflected
+line meets $K$ by compactness. This is the support condition, so
+Theorems~\ref{thm:caustic} and~\ref{thm:curved} apply.
+\end{proof}
 
 \subsection{The hemisphere outside the chart hypothesis}
 For the whole open hemisphere let $R$ flip the last ambient coordinate.
@@ -2199,7 +2550,7 @@ elliptic patch.
 
 For a Euclidean or space-form convex chart with real analytic
 mirror this implies that the periodic set has measure
-zero. No boundary segment is possible: the line would continue locally
+zero. No boundary segment is possible because the line would continue locally
 in the analytic mirror and then by closedness and analytic uniqueness
 along the entire affine line, contradicting compactness. All distinct
 ordered pairs of marks are thus transverse. Their space is connected
@@ -2212,32 +2563,301 @@ a derivative one order lower. Countably many such hypersurfaces in a
 countable atlas and a countable union over periods suffice. This argument
 does not give a periodic-set theorem for general smooth tables.
 
+\section{Twice differentiable mirrors}\label{sec:regularity}
+
+The transport proof uses derivatives of arbitrarily high order, but
+only on an open elliptic patch. We now explain why the reflection
+identities supply enough such patches on a $C^2$ mirror. The difficulty
+is then to join them. A dense union of smooth pieces by itself gives
+no control of third derivatives on their complement.
+
+\begin{proposition}\label{prop:join}
+Let $U$ be a connected open elliptic part of a $C^2$ mirror in any
+of the three charts. Suppose that an independent finite algebraic
+tuple with $k-s=n$ has common joint values on dense sets of the short
+chains of every length in $U$, including length one. Then $U$ lies
+on one nonsingular projective quadric. The same conclusion holds if
+a nonconstant polynomial integral has one value on all the tangents
+of $U$.
+\end{proposition}
+
+We adapt the pencil and second-order contact arguments of
+Peng and Wu~\cite{PWrat} for rational integrals. Two points need
+care for a finite tuple. A matched pair at a transverse collision
+can belong to different sheets. At a generic tangency of a
+\emph{moving} family of quadrics, however, the two sheets must agree.
+We use the first observation to recover regularity and the second to
+restrict the possible families of quadrics.
+
+\subsection{Smooth patches are dense}
+
+On each ordinary branch of full rank the complex kernel is isotropic.
+We first show that on an open dense set of real unit frames $(x,v)$
+the velocity differential of the branch at fixed $x$ is injective
+\emph{on real vectors}. Consider one real geodesic along which the
+branch is regular. Identify variations of this geodesic by their
+transverse position and transverse velocity $(a,b)$ in a parallel
+orthonormal frame at time zero. The symplectic pairing is
+$b\cdot a'-b'\cdot a$, by the line primitive in normal coordinates.
+Variations fixing the point at time $t$ satisfy
+\[
+             a=-\rho(t)b,\qquad
+       \rho(t)=t,\ \tan t,\ \tanh t
+\]
+in the Euclidean, spherical and hyperbolic cases, respectively, for
+small $t$. Indeed the transverse variation $j$ solves
+$j''+\kappa j=0$ with $j(0)=a$ and $j'(0)=b$, as follows also by
+differentiating the ambient geodesic formula. For two distinct small times the
+corresponding nonzero real $b$'s in the kernel would be orthogonal
+by isotropy. At most $n$ times can therefore be exceptional.
+Applying this to the finitely many sheets proves the assertion.
+The real restriction matters for complex-valued integrals.
+
+In any open patch of $U$ take a small box of transverse marked data
+with ordinary input and output, full rank and locally labeled branches.
+Both line projections are local diffeomorphisms there. By continuity
+and the finite closed cover by matching pairs, one pair agrees
+throughout a smaller box. If the outgoing branch has injective real
+velocity differential somewhere in it, freeze the incoming direction
+in a local analytic unit frame. Select $n$ real or imaginary components
+with invertible outgoing velocity derivative. The implicit function
+theorem then gives the reflected direction as an analytic function of
+the base point in an ambient neighborhood, agreeing on the mirror.
+The difference of the directions gives its normal line. In a graph
+chart the first derivatives are consequently smooth functions of the
+point and graph height. Repeated differentiation gives smoothness.
+
+Otherwise the outgoing branch has deficient vertical rank on this
+whole box. In algebraic coordinates for the base and the unit
+direction, a real minor nonzero as an ambient germ exists by the
+preceding time argument. It is algebraic, since complex conjugates on
+real arguments and derivatives of algebraic germs are algebraic.
+The nonzero constant term of a cleared minimal equation for this minor
+vanishes on the outgoing box. That box contains an open set of
+directions over each mark in a subpatch. Equating coefficients in
+the direction coordinates puts the subpatch on the zero set of a
+nonzero polynomial in the base alone. A polynomial of least degree
+vanishing there has nonzero gradient somewhere on it. The implicit
+function theorem gives a smooth subpatch again.
+
+In the prescribed-value case subtract the value. The resulting
+polynomial on geodesics cannot vanish on entire pencils over an
+open mirror patch, since transverse lines fill an open set. Work
+where the velocity restriction is nonzero. In local graph
+coordinates write direction vectors as $(u,r)$, normalized to unit
+length, with tangency at $r=\dd f(u)$. For an open set of $u$ the
+vanishing order in $r$ is finite. Choose the least such order $j$
+over the patch and directions. It persists in a product neighborhood
+by continuity and minimality. The $(j-1)$st derivative in $r$ now
+determines the tangent slope by the implicit function theorem (take a
+real or imaginary part with nonzero derivative). Use $n$ independent
+$u$'s there to recover $\dd f$ and bootstrap as above.
+
+The local smooth obstruction of Sections~\ref{sec:rank}
+and~\ref{sec:curved} thus puts a dense open part of $U$ on quadric
+patches. Their homogeneous matrices are invertible by ellipticity.
+
+\subsection{The possible quadratic forms}
+
+Use homogeneous columns $P$ and symmetric matrices $Q$ for the
+quadrics, writing $Q(P,V)=P^TQV$. On covectors let $G$ be
+$\operatorname{diag}(I_d,0)$ in Euclidean space and
+$\operatorname{diag}(I_d,\kappa)$ otherwise. At a physical point
+$P$ of the quadric,
+\[
+                 (QP)^TG(QP)>0 .
+\]
+Indeed in a centered chart at the point, with $P$ the last unit
+column, this is the squared length of the spatial conormal.
+We claim that the inverse matrices of the patches, up to scalar,
+lie in finitely many pencils
+\begin{equation}\label{eq:dualpen}
+                         B+tG .
+\end{equation}
+A single member is allowed.
+
+Here are details on the parameter set. Take the complex Zariski
+closure of the actual projective matrices. Every irreducible
+component contains a Zariski dense set of the actual matrices off
+the other components, so it is real and has smooth real points
+with a physical elliptic patch. On the invertible locus the cleared
+one-collision identity persists. Indeed for the two lines $L,L'$
+take the product over \emph{pairs} of sheets of
+\[
+                \sum_i q_i(F_i^\sigma(L)-F_i^\tau(L')) ,
+\]
+with independent indeterminates $q_i$. Its coefficients are rational
+in the two lines by conjugation. Clear denominators separately in the
+two inputs, using the monic equations or the symmetric product.
+At ordinary inputs vanishing as a polynomial in $q$ is equivalent
+to a joint match. Substitute reflection with conormal $QP$.
+To see the algebraic conditions explicitly, represent a direction
+by an arbitrary affine vector and normalize it with one square
+root as in \sref{sec:curved} (ordinary length in Euclidean space).
+Both signs are available since an identity on an open unit pencil
+extends to the whole sphere after clearing. Separate the two signs
+and clear the metric and normal denominators. Each coefficient
+in the direction variables must vanish on $Q(P,P)=0$, hence be
+divisible by that irreducible quadratic. An open real patch suffices
+by local complexification. This divisibility is closed in $[Q]$ since
+after homogenizing, multiplication by $Q$ on forms of the required
+degree has constant rank, so membership in its image is a minors
+condition. Conversely, on any nearby real quadric patch transverse
+rays at each end sweep open sets, so the original denominators can
+be removed on a dense open set. In the prescribed-value case use
+the same argument with a tangent direction, eliminating one component
+by $Q(P,V)=0$ on a chart where that coefficient is nonzero.
+
+Consider a regular real analytic arc $[Q(t)]$ in the smooth locus
+near such a matrix, so $\dot Q$ is nowhere proportional to $Q$.
+Near a mark with $\dot Q(P,P)\ne0$ the quadrics foliate a neighborhood.
+Such marks exist by irreducibility. The map sending the leaf, a mark
+on it and a unit tangent direction to the corresponding geodesic is a
+local diffeomorphism. A variation fixing the geodesic moves the mark
+along it, hence does not change the leaf to first order. Tangency
+then excludes motion along the line by the definite second form.
+Dimensions agree. This already precludes any such path in the
+prescribed-value case, since it would make the polynomial constant
+on an open set.
+
+For the tuple let $\lambda(L)$ be the local leaf label of the
+tangency. Discard duplicate components. Choose a central flag where
+all joint values are distinct and ordinary and all branches have
+full rank. Here we vary the leaf as well as the mark and direction,
+so these flags form a dense open set by the local diffeomorphism.
+Near this line a match at reflection must use the same branch at both
+ends, since reflection fixes the central tangent line. In a connected
+analytic box of marks, leaf labels and directions near the flag,
+one branch $F$ therefore satisfies the reflection identity throughout because
+the finite union of proper analytic zero sets has empty interior.
+
+At each nearby tangent ray the variation of direction along the
+mirror normal at fixed mark is killed by $\dd F$, by differentiating
+reflection. This vector spans the characteristic of the hypersurface
+of rays tangent to the leaf. Indeed its symplectic pairing tests the
+normal part of the variation of the mark, which vanishes on that
+hypersurface. Isotropy now gives $\ker\dd F\subset\ker\dd\lambda$.
+Complexify the real analytic label and the identity locally. In
+holomorphic submersion coordinates for $F$ it follows that $\lambda$
+is locally a function of $F$. Thus reflection at the central mark
+preserves tangency to nearby leaves for all lines in this box.
+
+This has a short expression in discriminants. Use centered coordinates
+at $P$ with unit normal $N$ and horizontal tangent vector $V$, both
+lifted with last coordinate zero. For a neighboring matrix $Q_t$,
+tangency of $V+rN$ is the quadratic equation
+\[
+ Q_t(P,V+rN)^2-Q_t(P,P)Q_t(V+rN,V+rN)=0 .
+\]
+On one side of the central leaf the two slopes are real, distinct
+and small. Indeed the leading coefficient tends to $Q(P,N)^2>0$
+and the constant term has nonzero first derivative
+$-\dot Q(P,P)Q(V,V)$. Both contacts tend to $P$. Reflection exchanges
+the slopes, so the linear coefficient vanishes. Differentiating it
+at the central leaf gives
+\begin{equation}\label{eq:pencilvariation}
+       \dot Q(P,V)Q(P,N)=\dot Q(P,P)Q(V,N).
+\end{equation}
+This holds for all tangent $V$ by linearity and at every moving mark
+on the arc by density of the chosen flags and continuity. Since $GQP=Q(P,N)N$ in these coordinates,
+\eqref{eq:pencilvariation} says that
+$\dot Q(P,P)/\big((QP)^TG(QP)\big)$ has zero derivative along the
+quadric.
+Consequently, for scalars $a,b$,
+\[
+                  \dot Q=aQGQ+bQ,\qquad
+           \frac{\dd}{\dd t}Q^{-1}=-aG-bQ^{-1}.
+\]
+Indeed a quadratic vanishing on the patch is proportional to $Q$.
+The two matrices on the right are independent since $(QP)^TG(QP)>0$
+there. Their coefficients are thus locally analytic. The differential
+equation gives \eqref{eq:dualpen} along the path. All paths through
+the same matrix give the same projective line. A real open ball in
+the smooth locus is Zariski dense in its irreducible component, by
+analytic coordinates. Applying the argument there, and counting
+zero-dimensional components separately, proves the finiteness claim.
+
+\subsection{A change of pencil is impossible}
+
+Fix a patch matrix $Q$ and let $U_Q$ be the relative interior of
+its zero locus in $U$. At limits of $U_Q$ the mirror agrees with
+$Q$ through order two. For each pencil take the relative closure
+in $U$ of its patches. These finitely many closed sets cover $U$.
+On the set for $B+tG$ the function of the mirror's tangent covector
+$\nu$ given by
+\[
+                    t_B(\nu)=-\frac{\nu^TB\nu}{\nu^TG\nu}
+\]
+has zero differential along the mirror, by continuity from the
+patches where it is their constant parameter. This uses $C^2$
+regularity. At a boundary point of $U_Q$ some different pencil
+must occur. Otherwise in a connected neighborhood the one parameter
+has zero differential everywhere and equals the parameter of $Q$,
+putting the whole neighborhood on $Q$ by density.
+
+For each different pencil the incident point is critical for
+$t_B(QP)$ on $Q(P,P)=0$, since the Gauss maps agree to first order.
+There are only finitely many critical values. Indeed on the open
+complex quadric where the denominator is nonzero the differential
+vanishes on each irreducible component of the critical locus, hence
+the function there is constant by separability. At each such value
+the projective matrices of approaching patches have a unique limit
+$D$. Use the adjugate of $B+tG$ after canceling its common vanishing
+power at that value. If $B+tG$ becomes singular, the limiting image
+lies in its proper kernel by the inverse identity. Otherwise $D$ is
+the inverse up to scale. In either case $D$ is not proportional to
+$Q$. Passing to the limit on the patches, $D$ vanishes through
+order two on the mirror and hence on $Q$ at the incident point.
+
+For each fixed $D$ only finitely many such points exist. First-order
+contact gives $DP=cQP$. Differentiating twice on the cone gives
+$(D-cQ)|_{\ker (QP)^T}=0$. Thus the nonzero quadratic $D-cQ$ has
+the linear factor $(QP)^T$, and has rank at most two. A three-row,
+three-column minor with nonzero leading coefficient in $c$ gives
+finitely many $c$'s. Each leaves at most two linear factors, and $Q$
+is invertible. This proves finiteness of the boundary of $U_Q$ in
+$U$. A connected manifold of dimension $n\ge2$ stays connected upon
+removal of finitely many points. Hence $U_Q$ is dense in $U$ and $Q$
+vanishes throughout. This proves Proposition~\ref{prop:join}.
+
+Apply the proposition on a connected component of the elliptic
+locus, using \sref{sec:virtual} on the smooth subpatches. The
+one-collision comparisons used to find those subpatches hold already
+for $C^2$ mirrors by transverse projection and the flight identities.
+The closedness argument of \lref{lem:flex} now makes the entire
+boundary component an ellipsoid in its chart. This completes the
+regularity step in Theorems~\ref{thm:main}, \ref{thm:shell}
+and~\ref{thm:curved}.
+
 \section{Invariant tangencies without a chosen contact}\label{sec:immersed}
 
 We prove the remaining assertions of Theorems~\ref{thm:caustic}
-and~\ref{thm:curved}. In what follows the table is smooth and convex,
-the hypersurface source is compact without boundary, and its image
+and~\ref{thm:curved}. The table is convex, the hypersurface
+source is compact without boundary, and its image
 lies in the interior. No convexity of this image is assumed. In the
 curved case all convex hulls and affine dimensions are taken in the
 projective chart.
 
 \subsection{What the hull determines}
-Take the convex hull of the image. It is compact: an affine dependence
+Take the convex hull of the image. It is compact since an affine dependence
 reduces a convex combination until at most $d+1$ terms remain, giving
 a compact simplex parametrization. It is full dimensional since an
 equal-dimensional immersion into an affine hyperplane would be open
 and have compact image. By the positive depth weights, every perspective
-maximum is attained already on the image. The supporting plane there is
+maximum at a regular mark is attained already on the image.
+The supporting plane there is
 tangent, so its line from the mark reflects to a line meeting the image.
-Thus \eqref{eq:sym} holds. Gruber's theorem~\cite{Gruber} in Euclidean
+Thus \eqref{eq:sym} holds at all regular marks, a dense set.
+Gruber's theorem~\cite{Gruber} in Euclidean
 space, or \sref{sec:ambient} in the curved case, gives a confocal pair
 consisting of the hull and the table. Every boundary point of the hull
-is exposed and hence belongs to the image.
+is exposed and hence belongs to the image. In particular the
+mirror is now smooth and strictly convex, so every hit is tested.
 
 For an embedded $C^1$ hypersurface the hull boundary is open in it by
 equal-dimensional local graphs, and closed by compactness. It is one
 component. All tangent lines of the other components enter the hull
-interior. Their reflections cannot be tangent to its boundary: reflection
+interior. Their reflections cannot be tangent to its boundary since reflection
 is an involution preserving the boundary of the perspective set. The
 remaining components therefore still have invariant tangencies. Iterate
 over the finitely many components. This proves the embedded assertion.
@@ -2248,7 +2868,7 @@ additional sheets, and this removal argument is not justified.
 Consider a $C^2$ immersion. At a contact with nonsingular second form,
 choose a nonasymptotic tangent direction, that is, one on which that
 form does not vanish. The tangent-line map from the unit tangent bundle
-has rank $2d-3$ there. Indeed use affine line coordinates: a kernel
+has rank $2d-3$ there. Indeed use affine line coordinates. A kernel
 variation must keep the direction fixed and move the contact along the
 line. Differentiating the tangent constraint excludes exactly this
 motion in a nonasymptotic direction. The mirror hit is transverse by
@@ -2281,7 +2901,7 @@ In Euclidean notation parametrize a local incoming sheet with nonsingular
 second form by its normal $p$, allowing positive scaling. Write the
 contact as $y(p)$ and $H(p)=p\cdot y(p)$, so $\dd H=y\cdot\dd p$.
 At the mirror $x$ let $p=a+sN$, $a\in E$. Solve $p\cdot x=H(p)$ for
-$s=s(x,a)$; the derivative in $s$ of the difference is the positive
+$s=s(x,a)$ since the derivative in $s$ of the difference is the positive
 depth $t=N\cdot(x-y)$. In \eqref{eq:persp} we have
 \begin{equation}\label{eq:slope}
                    s=a\cdot w,\qquad \dd_a s=w\cdot\dd a.
@@ -2293,7 +2913,7 @@ Thus they form a regular cone with tangent equation $\ang{\dd p}Y=0$.
 For $p=a+sN\in X^\perp$ this solves for $s$ by
 $\ang N Y=-t\ne0$, giving \eqref{eq:slope} with the positive metric
 on $E$ and \eqref{eq:ambdepth}. In either notation these data parametrize
-an open set of incidences: a contact and a line give a transverse hit,
+an open set of incidences. A contact and a line give a transverse hit,
 and conversely the plane through that hit gives its local contact and
 the line joining them.
 
@@ -2338,7 +2958,7 @@ projection of $B/|Bx|$ gives identity. From \eqref{eq:two} we obtain
 In a space form write the outer equation $\ang X{CX}=0$, negative
 inside, and put $b=\sqrt{\ang{CX}{CX}}$. Then $N=CX/b$ and
 $A$ is the tangential projection of $C/b$ on $E$. For $a\in E$,
-$C^{-1}a$ is orthogonal to $N$; removing its $X$ component changes
+$C^{-1}a$ is orthogonal to $N$. Removing its $X$ component changes
 its image under $C$ only by a normal. Hence
 $\ang a{A^{-1}a}=b\ang a{C^{-1}a}$. Since $C^{-1}N=X/b$, the curved
 counterpart of \eqref{eq:dualratio} is
@@ -2355,7 +2975,7 @@ the differential of the right side to vanish, as $\dim E\ge2$.
 Consequently the left side is locally constant at the contacts in a
 matching patch. On any elliptic component of the immersion the projection
 of the dense open matching incidences onto the contacts is open and
-dense: all directions there are nonasymptotic and the bundle projection
+dense since all directions there are nonasymptotic and the bundle projection
 is open. The left side is $C^1$ on the component, so its differential
 vanishes everywhere. Denote the constant by $\tau>0$.
 
@@ -2369,7 +2989,7 @@ and $y^TF^{-1}y=1$.
 In a space form put $D_0=C^{-1}-\tau I$. The ambient cone of incoming
 normals satisfies $\ang p{D_0p}=0$. Differentiating and using its
 tangent equation $\ang{\dd p}Y=0$ gives $D_0p$ proportional to $Y$.
-It cannot vanish on an open patch: those normals span the ambient
+It cannot vanish on an open patch since those normals span the ambient
 space, for a fixed vector orthogonal to them all would annihilate all
 their derivatives and hence be proportional to every $Y$ there. Also
 $D_0\ne0$ since $C$ is not scalar. Thus the image of $D_0$ contains
@@ -2385,129 +3005,131 @@ elliptic point by a containing chart ball. Its elliptic component is
 therefore the entire source component. Its image is open by local
 embedding and closed by compactness in a quadric
 component, hence a whole compact ellipsoid in the chart. This proves the
-claimed image statement without assuming injectivity of the immersion.
+claimed image statement. In fact the restriction to each component is a proper
+local diffeomorphism onto an ellipsoid boundary, hence a covering.
+Since $d-1\ge2$ the target is simply connected and each such covering
+from a connected component has one sheet. Different components can
+still have the same image.
 Conversely the boundary of each full-dimensional confocal interior body
 has invariant tangent lines by the symmetry of the perspective set.
 
-\section*{Supplementary computations}
-Neither script is used as a premise in any proof. Both use deterministic
-inputs and the Python standard library, with assertions enabled on macOS
-or Linux. They print their sample parameters and peak memory usage.
+\section*{Scope of the verification}
 
-\paragraph{Exact arithmetic.}
-The scripts check polynomial identities for the quartic, a scaled graph
-and the cubic recurrence in sample dimensions. In \texttt{verify.py}
-direct multiplication tests $M_tU_qx$ in $96$ rational cases, including
-$24$ with $t=q$. In \texttt{verify\_geometry.py} write the determinant
-\eqref{eq:curvedint} at $X=e_{d+1}$ as $P(t)/D(t)^2$, where $D$ uses
-each distinct pole once. At $t=-a_i$ the tests check $P=0$ and extract
-$P'/(D')^2$ for eight block residues per curvature, four with repeated
-axes. The additional singular mirrors, cone, prescribed cycle permutations,
-differential equation and planar flex are auxiliary examples, not tests
-of billiard monodromy.
+The classifications are proved above independently of computation. A partial Lean~4 formalization proves
+the real cubic recurrence, word separation, a lower bound on the line
+count and Zariski density at fixed real inputs, also after scalar extension. It proves
+the finite-sheet product argument. Its matrix rank bound assumes
+independence, the bracket bound, wordwise simultaneous vanishing and
+implicit differentiation with nonzero height derivatives. The latter
+need not hold for initial equations with multiple roots.
+The passage from mirrors to the cubic, continuation, moving germs and
+the construction of independent initials are outside this formalization.
 
-\paragraph{Modular witnesses.}
-Over $\mathbb F_{65537}$, \texttt{verify.py} checks momentum ranks for
-block sizes $3,4,6,9$ and scalar cubic weights $2$ through $60$ (weight
-one is empty). From $(s_0,s_1)=(11,1)$, $c=1$, it retains $149$ distinct
-$(M,J)$ after filtering inadmissible steps over $25$ layers. The first
-$110$ lexicographically sorted rows give rank $91$ for the monomials of
-total degree at most $12$. This finite matrix does not establish orbit
-density. The second script checks scalar weights $2$ through $30$ over
-the integers.
+For Euclidean confocal quadrics the formalization proves flight and
+reflection identities, commutation and generic independence modulo
+speed. For independence it uses regular resolvent values and block
+sums in place of the residue selection. For a \emph{prescribed} ellipsoidal or focal solid
+it proves the support criterion and constancy of the parameter along
+differentiable paths with continuous normals. For the quartic it checks
+the gradient, positive Hessian, horizontal prefix integrals and
+an independence witness with an auxiliary row, and vanishing of the homogenized equation and
+its first derivatives at isotropic infinity. Irreducibility and the
+upper bounds are proved here. None of the five classifications is
+formalized in full. In particular shell necessity, the $C^2$ argument,
+reconstruction of the inner body, immersed tangencies and the
+space-form results are outside the formalization.
 
-\paragraph{Intervals and floating point.}
-Both programs enclose the same recurrence from $r=1/2$, $b=c=1$ by
-outward rounding at scales $10^{55}$ and $2^{180}$, respectively. At
-depth $12$ each separates $4096$ ratios. The first separates $2048$
-projections $M+J$; the second separates $2048$ line boxes after pairing
-siblings by the common-line identity, not by interval overlap alone.
-The floating-point checks in \texttt{verify.py} use $1000$ prescribed
-alternating hits at levels $1,4$ in dimension five (hit tolerance
-$2\cdot10^{-14}$, drift tolerance $10^{-10}$ for five sampled pencil
-values) and one-sided differences of step $10^{-6}$ at $\ell/R=0.83$
-for the trace and determinant in \eqref{eq:waist} (tolerance $10^{-9}$).
-These are numerical comparisons, not interval bounds.
+The accompanying Python checks are illustrative. They test selected
+identities for the pencils, quartic and recurrence by exact arithmetic,
+and finite rank examples modulo $65537$. Two interval calculations
+separate $4096$ ratios and $2048$ lines at depth $12$ for
+$r=1/2$, $b=c=1$. The shell trajectory and the linearization
+\eqref{eq:waist} are floating-point comparisons. No classification
+or density claim relies on these computations.
 
 \section*{Author contributions and use of AI}
-Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, Lean 4 formalization, and manuscript drafting.
 
 \begin{thebibliography}{99}
 
 \bibitem{ADK}
 A.~Avila, J.~De Simoi and V.~Kaloshin, An integrable deformation of an
-ellipse of small eccentricity is an ellipse, \emph{Ann. of Math.} (2)
-\textbf{184} (2016), 527--558.
+ellipse of small eccentricity is an ellipse, \href{https://doi.org/10.4007/annals.2016.184.2.5}{\emph{Ann. of Math.}} (2)
+\textbf{184} (2016), no.~2, 527--558.
 
 \bibitem{Berger}
 M.~Berger, Seules les quadriques admettent des caustiques,
-\emph{Bull. Soc. Math. France} \textbf{123} (1995), 107--116.
+\href{https://doi.org/10.24033/bsmf.2252}{\emph{Bull. Soc. Math. France}} \textbf{123} (1995), no.~1, 107--116.
 
 \bibitem{BM17}
 M.~Bialy and A.~E.~Mironov, Angular billiard and algebraic Birkhoff
-conjecture, \emph{Adv. Math.} \textbf{313} (2017), 102--126.
+conjecture, \href{https://doi.org/10.1016/j.aim.2017.04.001}{\emph{Adv. Math.}} \textbf{313} (2017), 102--126.
 
 \bibitem{BM17curved}
 M.~Bialy and A.~E.~Mironov, Algebraic Birkhoff conjecture for billiards
-on sphere and hyperbolic plane, \emph{J. Geom. Phys.} \textbf{115}
+on sphere and hyperbolic plane, \href{https://doi.org/10.1016/j.geomphys.2016.04.017}{\emph{J. Geom. Phys.}} \textbf{115}
 (2017), 150--156.
 
 \bibitem{BM22}
 M.~Bialy and A.~E.~Mironov, The Birkhoff--Poritsky conjecture for
-centrally-symmetric billiard tables, \emph{Ann. of Math.} (2)
-\textbf{196} (2022), 389--413.
+centrally-symmetric billiard tables, \href{https://doi.org/10.4007/annals.2022.196.1.2}{\emph{Ann. of Math.}} (2)
+\textbf{196} (2022), no.~1, 389--413.
 
 \bibitem{BG}
 G.~Bianchi and P.~M.~Gruber, Characterizations of ellipsoids,
-\emph{Arch. Math.} \textbf{49} (1987), 344--350.
+\href{https://doi.org/10.1007/BF01210721}{\emph{Arch. Math.}} \textbf{49} (1987), no.~4, 344--350.
 
 \bibitem{Birkhoff}
 G.~D.~Birkhoff, \emph{Dynamical Systems}, Amer. Math. Soc. Colloquium
 Publications, vol.~9, American Mathematical Society, New York, 1927.
 
 \bibitem{Bolotin}
-S.~V.~Bolotin, Integrable Birkhoff billiards, \emph{Vestnik Moskov.
-Univ. Ser.~I Mat. Mekh.} (1990), no.~2, 33--36 (Russian).
+S.~V.~Bolotin, Integrable Birkhoff billiards, \href{https://www.mathnet.ru/eng/vmumm2629}{\emph{Vestnik Moskov.
+Univ. Ser.~I Mat. Mekh.}} (1990), no.~2, 33--36 (Russian).
 
 \bibitem{Bolotin92}
 S.~V.~Bolotin, Integrable billiards on surfaces of constant curvature,
-\emph{Math. Notes} \textbf{51} (1992), 117--123.
+\href{https://doi.org/10.1007/BF02102114}{\emph{Math. Notes}} \textbf{51} (1992), no.~2, 117--123.
 
 \bibitem{DR}
 V.~Dragovi\'c and M.~Radnovi\'c, Integrable billiards and quadrics,
-\emph{Russian Math. Surveys} \textbf{65} (2010), 319--379.
+\href{https://doi.org/10.1070/RM2010v065n02ABEH004673}{\emph{Russian Math. Surveys}} \textbf{65} (2010), no.~2, 319--379.
 
 \bibitem{Fierobe}
 C.~Fierobe, Only quadrics have pseudo-caustics -- on caustics of
 Riemannian, pseudo-Euclidean and projective billiards in higher
-dimensions, \emph{Math. Z.} \textbf{312} (2026), article 67.
+dimensions, \href{https://doi.org/10.1007/s00209-026-03939-3}{\emph{Math. Z.}} \textbf{312} (2026), no.~3, article 67.
 
 \bibitem{Glutsyuk20}
 A.~Glutsyuk, On commuting billiards in higher-dimensional spaces of
-constant curvature, \emph{Pacific J. Math.} \textbf{305} (2020), 577--595.
+constant curvature, \href{https://doi.org/10.2140/pjm.2020.305.577}{\emph{Pacific J. Math.}} \textbf{305} (2020), no.~2, 577--595.
 
 \bibitem{Glutsyuk21}
 A.~Glutsyuk, On polynomially integrable Birkhoff billiards on surfaces
-of constant curvature, \emph{J. Eur. Math. Soc.} \textbf{23} (2021),
+of constant curvature, \href{https://doi.org/10.4171/JEMS/1027}{\emph{J. Eur. Math. Soc.}} \textbf{23} (2021), no.~3,
 995--1049.
 
 \bibitem{Gruber}
 P.~M.~Gruber, Only ellipsoids have caustics,
-\emph{Math. Ann.} \textbf{303} (1995), 185--194.
-\href{https://doi.org/10.1007/BF01460986}{DOI: 10.1007/BF01460986}.
+\href{https://doi.org/10.1007/BF01460986}{\emph{Math. Ann.}} \textbf{303} (1995), no.~1, 185--194.
 
 \bibitem{JJ}
 B.~Jovanovi\'c and V.~Jovanovi\'c, Geodesic and billiard flows on
 quadrics in pseudo-Euclidean spaces: L--A pairs and Chasles theorem,
-\emph{Int. Math. Res. Not.} \textbf{2015} (2015), 6618--6638.
+\href{https://doi.org/10.1093/imrn/rnu141}{\emph{Int. Math. Res. Not.}} \textbf{2015} (2015), no.~15, 6618--6638.
 
 \bibitem{KS}
 V.~Kaloshin and A.~Sorrentino, On the local Birkhoff conjecture for
-convex billiards, \emph{Ann. of Math.} (2) \textbf{188} (2018), 315--380.
+convex billiards, \href{https://doi.org/10.4007/annals.2018.188.1.6}{\emph{Ann. of Math.}} (2) \textbf{188} (2018), no.~1, 315--380.
 
 \bibitem{Minguzzi}
 E.~Minguzzi, Affine sphere relativity,
-\emph{Comm. Math. Phys.} \textbf{350} (2017), 749--801.
+\href{https://doi.org/10.1007/s00220-016-2802-9}{\emph{Comm. Math. Phys.}} \textbf{350} (2017), no.~2, 749--801.
+
+\bibitem{PWrat}
+Q.~Peng and P.~Wu, The higher-dimensional algebraic and rational
+Birkhoff conjecture in constant-curvature spaces, preprint (2026),
+\href{https://doi.org/10.5281/zenodo.25229441}{doi:10.5281/zenodo.25229441}.
 
 \bibitem{Tabachnikov}
 S.~Tabachnikov, \emph{Geometry and Billiards}, Student Mathematical
@@ -2515,21 +3137,21 @@ Library, vol.~30, American Mathematical Society, Providence, RI, 2005.
 
 \bibitem{TabOuter}
 S.~Tabachnikov, On algebraically integrable outer billiards,
-\emph{Pacific J. Math.} \textbf{235} (2008), 89--92.
+\href{https://doi.org/10.2140/pjm.2008.235.89}{\emph{Pacific J. Math.}} \textbf{235} (2008), no.~1, 89--92.
 
 \bibitem{Veselov88}
 A.~P.~Veselov, Integrable discrete-time systems and difference
-operators, \emph{Funct. Anal. Appl.} \textbf{22} (1988), 83--93.
+operators, \href{https://doi.org/10.1007/BF01077598}{\emph{Funct. Anal. Appl.}} \textbf{22} (1988), no.~2, 83--93.
 
 \bibitem{Veselov}
 A.~P.~Veselov, Confocal surfaces and integrable billiards on the sphere
-and in the Lobachevsky space, \emph{J. Geom. Phys.} \textbf{7} (1990),
+and in the Lobachevsky space, \href{https://doi.org/10.1016/0393-0440(90)90021-T}{\emph{J. Geom. Phys.}} \textbf{7} (1990), no.~1,
 81--107.
 
 \bibitem{Ziglin}
 S.~L.~Ziglin, Branching of solutions and nonexistence of first integrals
-in Hamiltonian mechanics.~I, \emph{Funct. Anal. Appl.} \textbf{16}
-(1982), 181--189.
+in Hamiltonian mechanics.~I, \href{https://doi.org/10.1007/BF01081586}{\emph{Funct. Anal. Appl.}} \textbf{16}
+(1982), no.~3, 181--189.
 
 \end{thebibliography}
 \end{document}
